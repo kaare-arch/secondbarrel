@@ -1,0 +1,51 @@
+{
+ "id": "f67c9f2d-f7c2-44df-b71d-9307119434e3",
+ "detail_id": "6669ac635a6a1cfd",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f67c9f2d-f7c2-44df-b71d-9307119434e3/lanber-ibargun-og-baron-12-70",
+ "title": "Lanber Ibargun og Baron 12/70",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": "Lanber",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "6760",
+ "by": "Ribe",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/f67c9f2d-f7c2-44df-b71d-9307119434e3/0.webp",
+ "image_count": 4,
+ "lat": 55.30372309,
+ "lon": 8.77710386,
+ "description": "Lanber Ibargun og Lanber Baron\n12/70. O/U. Rigtig fin stand. Ingen slør\n2500,- pr stk eller byd.",
+ "images": [
+  {
+   "full": "/images/f67c9f2d-f7c2-44df-b71d-9307119434e3/0.webp",
+   "thumb": "/thumbs/f67c9f2d-f7c2-44df-b71d-9307119434e3/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f67c9f2d-f7c2-44df-b71d-9307119434e3/1.webp",
+   "thumb": "/thumbs/f67c9f2d-f7c2-44df-b71d-9307119434e3/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f67c9f2d-f7c2-44df-b71d-9307119434e3/2.webp",
+   "thumb": "/thumbs/f67c9f2d-f7c2-44df-b71d-9307119434e3/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f67c9f2d-f7c2-44df-b71d-9307119434e3/3.webp",
+   "thumb": "/thumbs/f67c9f2d-f7c2-44df-b71d-9307119434e3/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

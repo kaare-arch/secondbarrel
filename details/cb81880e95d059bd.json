@@ -1,0 +1,43 @@
+{
+ "id": "eb415c62-03cd-4a52-ab41-8c73f4d7d67f",
+ "detail_id": "cb81880e95d059bd",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/fin-side-bye-side",
+ "title": "Fin side bye side",
+ "price_dkk": 1000,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "4780",
+ "by": "Stege",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/0.webp",
+ "image_count": 3,
+ "lat": 54.94502181,
+ "lon": 12.2412004,
+ "description": "Fin side bye side. Kun få brugsspor.  Jeg har lidt svært ved at tyde mærket. Jeg har overtaget den fra min afdøde fætter",
+ "images": [
+  {
+   "full": "/images/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/0.webp",
+   "thumb": "/thumbs/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/1.webp",
+   "thumb": "/thumbs/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/2.webp",
+   "thumb": "/thumbs/eb415c62-03cd-4a52-ab41-8c73f4d7d67f/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

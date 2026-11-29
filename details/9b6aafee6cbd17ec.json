@@ -1,0 +1,31 @@
+{
+ "id": "fa90896d-1038-4bfd-ab42-a742e090938c",
+ "detail_id": "9b6aafee6cbd17ec",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/fa90896d-1038-4bfd-ab42-a742e090938c/jagt-riffel",
+ "title": "Jagt riffel",
+ "price_dkk": 6000,
+ "weapon_type": "Jagtriffel",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "9600",
+ "by": "Aars",
+ "stand_gg": null,
+ "thumb": "/thumbs/fa90896d-1038-4bfd-ab42-a742e090938c/0.webp",
+ "image_count": 1,
+ "lat": 56.80003403,
+ "lon": 9.49610809,
+ "description": "Sælges samlet til 6000 med våbenskab.\n\nRiffel alene 3500\nHagl gevær 3000\n\nVåbenskab føler kun med ved samlet salg af det hele.",
+ "images": [
+  {
+   "full": "/images/fa90896d-1038-4bfd-ab42-a742e090938c/0.webp",
+   "thumb": "/thumbs/fa90896d-1038-4bfd-ab42-a742e090938c/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

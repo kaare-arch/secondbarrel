@@ -1,0 +1,49 @@
+{
+ "id": "795285ad-5177-4548-abb4-e098acb89e5e",
+ "detail_id": "b75730f7c5b5cf53",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/795285ad-5177-4548-abb4-e098acb89e5e/saddlering-carbine",
+ "title": "Saddlering Carbine",
+ "price_dkk": 3500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Winchester",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "2791",
+ "by": "Dragør",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/795285ad-5177-4548-abb4-e098acb89e5e/0.webp",
+ "image_count": 4,
+ "lat": 55.57811737,
+ "lon": 12.5946831,
+ "description": "Saddlering carbine fremstillet i Italien til Navy Arms New Jersey. Model 1873 (Winchester) Kaliber 44-40. rifflen er mekanisk i god stand med brugspor (trykmærker). Bagsigte er en laddersight som kan klappes op/ned",
+ "images": [
+  {
+   "full": "/images/795285ad-5177-4548-abb4-e098acb89e5e/0.webp",
+   "thumb": "/thumbs/795285ad-5177-4548-abb4-e098acb89e5e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/795285ad-5177-4548-abb4-e098acb89e5e/1.webp",
+   "thumb": "/thumbs/795285ad-5177-4548-abb4-e098acb89e5e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/795285ad-5177-4548-abb4-e098acb89e5e/2.webp",
+   "thumb": "/thumbs/795285ad-5177-4548-abb4-e098acb89e5e/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/795285ad-5177-4548-abb4-e098acb89e5e/3.webp",
+   "thumb": "/thumbs/795285ad-5177-4548-abb4-e098acb89e5e/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

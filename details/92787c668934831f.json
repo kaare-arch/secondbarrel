@@ -1,0 +1,39 @@
+{
+ "id": "52d4434d-0fd9-45c1-9c4b-1587be99eb09",
+ "detail_id": "92787c668934831f",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/52d4434d-0fd9-45c1-9c4b-1587be99eb09/tippmann-m4-22-lr",
+ "title": "tippmann m4-22 LR",
+ "price_dkk": 9000,
+ "weapon_type": "Jagtriffel",
+ "brand": null,
+ "calibers": [
+  ".22 LR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "4880",
+ "by": "Nysted",
+ "stand_gg": null,
+ "thumb": "/thumbs/52d4434d-0fd9-45c1-9c4b-1587be99eb09/0.webp",
+ "image_count": 2,
+ "lat": 54.6647905,
+ "lon": 11.78687222,
+ "description": "tippmann m4-22, 22LR Halvautomatisk.\n\n2 stk 25 skuds magasiner.\n1 stk 10 skuds magasin.\nSpeedloader.\nA-tec dæmper.\n\"Vortex – Razor AMG UH-1\" (en utrolig god kopi)\n\"surefire lygte\"\nmagpul grip.\ngerman tactical stock.\nMontetet 3D printet grip og front grip.",
+ "images": [
+  {
+   "full": "/images/52d4434d-0fd9-45c1-9c4b-1587be99eb09/0.webp",
+   "thumb": "/thumbs/52d4434d-0fd9-45c1-9c4b-1587be99eb09/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/52d4434d-0fd9-45c1-9c4b-1587be99eb09/1.webp",
+   "thumb": "/thumbs/52d4434d-0fd9-45c1-9c4b-1587be99eb09/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

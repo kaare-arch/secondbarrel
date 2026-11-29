@@ -1,0 +1,63 @@
+{
+ "id": "d997b036-a6ba-43f5-b344-14d8735e5e8a",
+ "detail_id": "501275f36c1dde02",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/d997b036-a6ba-43f5-b344-14d8735e5e8a/dickinson-hunter",
+ "title": "Dickinson hunter",
+ "price_dkk": 3000,
+ "weapon_type": "Haglgevær",
+ "brand": "Dickinson",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-28",
+ "age_days": 0,
+ "postnummer": "7950",
+ "by": "Erslev",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/0.webp",
+ "image_count": 6,
+ "lat": 56.8499435,
+ "lon": 8.70467586,
+ "description": "Helt ny Dickinson Hunter 12/76 med chokes, løbsvælger, ejektor og singletræk. 71cm løb og 37,5 cm fra bagskæfte til aftrækker. Ekstra chokes og foderal medfølger.",
+ "images": [
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/0.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/1.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/2.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/3.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/4.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/d997b036-a6ba-43f5-b344-14d8735e5e8a/5.webp",
+   "thumb": "/thumbs/d997b036-a6ba-43f5-b344-14d8735e5e8a/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
