@@ -1,0 +1,75 @@
+{
+ "id": "fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae",
+ "detail_id": "b67c4658177b7054",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/auguste-lebeau-courally-cal-12-65",
+ "title": "Auguste Lebeau-Courally cal 12/65",
+ "price_dkk": 900,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12 (ukendt kammer)"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-29",
+ "age_days": 0,
+ "postnummer": "9200",
+ "by": "Aalborg SV",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/0.webp",
+ "image_count": 8,
+ "lat": 57.00928951,
+ "lon": 9.86220561,
+ "description": "Ejector, ingen slør, pæn, uden rust, indvendig er løb uden rust. Auguste Lebeau-Courally er anerkendt for løsninger og kvalitet. Fx. tag et kig på låsen (billedet hvor geværet er knækket). Total længde 106cm, løbslængde 65cm, længde til 1. aftrækker 36cm",
+ "images": [
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/0.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/1.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/2.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/3.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/4.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/5.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/6.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/7.webp",
+   "thumb": "/thumbs/fa32e5b9-a9d9-4a3d-9288-237c01c5e7ae/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

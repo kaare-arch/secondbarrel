@@ -1,0 +1,75 @@
+{
+ "id": "2dcf3874-15f3-4362-af15-ac7965b1f9d2",
+ "detail_id": "bf0e9903806d495c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/2dcf3874-15f3-4362-af15-ac7965b1f9d2/pieber-bayard-herstal-hanegevaer-flotte-gravering",
+ "title": "Pieber Bayard Herstal, hanegevær, flotte gravering",
+ "price_dkk": 1050,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12 (ukendt kammer)"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-29",
+ "age_days": 0,
+ "postnummer": "9200",
+ "by": "Aalborg SV",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/0.webp",
+ "image_count": 8,
+ "lat": 57.00928951,
+ "lon": 9.86220561,
+ "description": "Pieber Bayard Herstal, hanegevær, flotte graveringer, cal 12/65. Sortkrudt.\nTotallængde 117cm, løbslængde 75cm, afstand til 1. aftrækker 37cm",
+ "images": [
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/0.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/1.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/2.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/3.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/4.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/5.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/6.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/2dcf3874-15f3-4362-af15-ac7965b1f9d2/7.webp",
+   "thumb": "/thumbs/2dcf3874-15f3-4362-af15-ac7965b1f9d2/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

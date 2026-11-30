@@ -1,6 +1,6 @@
 {
  "site": "https://secondbarrel.com",
- "updated": "29. nov. 2026 kl. 01:32",
+ "updated": "30. nov. 2026 kl. 01:36",
  "fields": {
   "title": "annoncens titel",
   "price_dkk": "udbudspris i kr. (sælgers egen pris)",
@@ -21,13 +21,13 @@
  "feeds": [
   {
    "type": "Jagtriffel",
-   "count": 1262,
+   "count": 1259,
    "feed": "https://secondbarrel.com/feed/jagtrifler.json",
    "page": "https://secondbarrel.com/jagtrifler/"
   },
   {
    "type": "Haglgevær",
-   "count": 660,
+   "count": 666,
    "feed": "https://secondbarrel.com/feed/haglgevaer.json",
    "page": "https://secondbarrel.com/haglgevaer/"
   },

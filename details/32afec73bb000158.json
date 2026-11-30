@@ -1,0 +1,55 @@
+{
+ "id": "a9d8854d-16d0-4d8c-900a-e2302c486b82",
+ "detail_id": "32afec73bb000158",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/a9d8854d-16d0-4d8c-900a-e2302c486b82/browning-b-725-sporter-links",
+ "title": "Browning B 725 Sporter Links",
+ "price_dkk": 16000,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-11-29",
+ "age_days": 0,
+ "postnummer": "7400",
+ "by": "Herning",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/0.webp",
+ "image_count": 5,
+ "lat": 56.11911505,
+ "lon": 8.98775376,
+ "description": "Flot, meget lidt brugt flugtskydningsgevær Browning true links over og under 76 cm ventileret løb, pistolgreb og justerbar skæfte. Kun brugt på skydebane og skudt under 500 skud. Står som ny.\nSkæftelængde 38 cm.\n\nOmregistrering sker ved evt. afhentning.",
+ "images": [
+  {
+   "full": "/images/a9d8854d-16d0-4d8c-900a-e2302c486b82/0.webp",
+   "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a9d8854d-16d0-4d8c-900a-e2302c486b82/1.webp",
+   "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a9d8854d-16d0-4d8c-900a-e2302c486b82/2.webp",
+   "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a9d8854d-16d0-4d8c-900a-e2302c486b82/3.webp",
+   "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a9d8854d-16d0-4d8c-900a-e2302c486b82/4.webp",
+   "thumb": "/thumbs/a9d8854d-16d0-4d8c-900a-e2302c486b82/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

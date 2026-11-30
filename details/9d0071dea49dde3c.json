@@ -1,0 +1,57 @@
+{
+ "id": "00b597a7-0186-427b-8baf-aa8f6ed691ab",
+ "detail_id": "9d0071dea49dde3c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/00b597a7-0186-427b-8baf-aa8f6ed691ab/beretta-686-silver-pigeon-i-classic",
+ "title": "Beretta 686 Silver Pigeon I Classic",
+ "price_dkk": 14999,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-29",
+ "age_days": 0,
+ "postnummer": "6270",
+ "by": "Tønder",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/0.webp",
+ "image_count": 5,
+ "lat": 54.95248429,
+ "lon": 8.89453488,
+ "description": "Meget velholdt haglgevær ( 12/76 løb 71 cm, kolbe 37,5) uden ridser eller skrammer, fremstår som nyt. Har kun været brugt til flugtskydning, max 500 skud. Geværet adskiller sig fra standard 686 pga. specielle graveringer af sneppe og agerhøne på baskyle samt fasan på aftrækkerbøjle. Har været ejet af mig fra ny, pris dengang i 2020 var 17999,-",
+ "images": [
+  {
+   "full": "/images/00b597a7-0186-427b-8baf-aa8f6ed691ab/0.webp",
+   "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00b597a7-0186-427b-8baf-aa8f6ed691ab/1.webp",
+   "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00b597a7-0186-427b-8baf-aa8f6ed691ab/2.webp",
+   "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00b597a7-0186-427b-8baf-aa8f6ed691ab/3.webp",
+   "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00b597a7-0186-427b-8baf-aa8f6ed691ab/2.webp",
+   "thumb": "/thumbs/00b597a7-0186-427b-8baf-aa8f6ed691ab/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

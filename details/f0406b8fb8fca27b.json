@@ -1,0 +1,45 @@
+{
+ "id": "70daf12c-64b9-488e-8a05-1f8ba65c71e2",
+ "detail_id": "f0406b8fb8fca27b",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/70daf12c-64b9-488e-8a05-1f8ba65c71e2/2-gamle-skydere",
+ "title": "2 gamle skydere.",
+ "price_dkk": 1300,
+ "weapon_type": "Haglgevær",
+ "brand": "Simson",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-29",
+ "age_days": 0,
+ "postnummer": "6430",
+ "by": "Nordborg",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/70daf12c-64b9-488e-8a05-1f8ba65c71e2/0.webp",
+ "image_count": 3,
+ "lat": 55.04290138,
+ "lon": 9.77041161,
+ "description": "Sælger hermed 2 gamle s/s. \n1 stk. Simson-Suhl kal. 12/70 med ejektor og 1. stk Piper Ballard kal. 12/70. \nBegge er testet til stål. \nSælges samlet. \nTlf. [tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/70daf12c-64b9-488e-8a05-1f8ba65c71e2/0.webp",
+   "thumb": "/thumbs/70daf12c-64b9-488e-8a05-1f8ba65c71e2/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/70daf12c-64b9-488e-8a05-1f8ba65c71e2/1.webp",
+   "thumb": "/thumbs/70daf12c-64b9-488e-8a05-1f8ba65c71e2/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/70daf12c-64b9-488e-8a05-1f8ba65c71e2/2.webp",
+   "thumb": "/thumbs/70daf12c-64b9-488e-8a05-1f8ba65c71e2/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
