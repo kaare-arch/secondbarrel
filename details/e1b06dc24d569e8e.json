@@ -1,0 +1,36 @@
+{
+ "id": "ce83ca48-b186-4a74-9991-62c4a0d2fb00",
+ "detail_id": "e1b06dc24d569e8e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ce83ca48-b186-4a74-9991-62c4a0d2fb00/tikka-3-skuds-magasin-t3x-long",
+ "title": "Tikka 3-skuds / 5-skuds magasin T3x Long",
+ "price_dkk": 400,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  "6,5x55",
+  "7x64",
+  ".30-06",
+  "9,3x62"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-17",
+ "age_days": 13,
+ "postnummer": "5892",
+ "by": "Gudbjerg Sydfyn",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/ce83ca48-b186-4a74-9991-62c4a0d2fb00/0.webp",
+ "image_count": 1,
+ "lat": 55.15512414,
+ "lon": 10.63638217,
+ "description": "Tikka 3-skuds magasin T3x Long (25-06, 6.5x55, 270w, 7x64, 30-06, 8x57is, 9.3x62, 7mm, 300wm, 388wm)\n\nTikka, T3, Magasin, 3-skuds, Tikka T3x, \n\n3 skuds magasin L 400 kr\n5 skuds magasin L 650 kr\n\nBefinder sig på Sydfyn",
+ "images": [
+  {
+   "full": "/images/ce83ca48-b186-4a74-9991-62c4a0d2fb00/0.webp",
+   "thumb": "/thumbs/ce83ca48-b186-4a74-9991-62c4a0d2fb00/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

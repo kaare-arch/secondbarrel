@@ -1,0 +1,63 @@
+{
+ "id": "1ff996c5-d4db-456a-aa38-d34789498c4e",
+ "detail_id": "8bbd00801fa5f4bd",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/1ff996c5-d4db-456a-aa38-d34789498c4e/blaser-f16-game-12-76",
+ "title": "Blaser F16 game 12/76",
+ "price_dkk": 18500,
+ "weapon_type": "Haglgevær",
+ "brand": "Blaser",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-30",
+ "age_days": 0,
+ "postnummer": "4000",
+ "by": "Roskilde",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/0.webp",
+ "image_count": 6,
+ "lat": 55.62171234,
+ "lon": 12.05578482,
+ "description": "Rigtig fin F16 sælges med meget få brugspor. Har været på jagt 2-3 gange om året.",
+ "images": [
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/0.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/1.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/2.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/3.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/4.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ff996c5-d4db-456a-aa38-d34789498c4e/5.webp",
+   "thumb": "/thumbs/1ff996c5-d4db-456a-aa38-d34789498c4e/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56",
+ "detail_id": "5d714b1ff3642963",
+ "source": "macnab.eu",
+ "source_label": "Macnab",
+ "url": "https://www.macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56",
+ "title": "Mauser Mauser 7x64 m. Jena 3-12x56",
+ "price_dkk": 4995,
+ "weapon_type": "Jagtriffel",
+ "brand": "Mauser",
+ "calibers": [
+  "7x64"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "6400",
+ "by": "Sønderborg",
+ "stand_gg": null,
+ "thumb": "/thumbs/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/0.webp",
+ "image_count": 4,
+ "lat": 54.9535844,
+ "lon": 9.69069026,
+ "description": "Mauser 7x64 m. Jena 3-12x56",
+ "images": [
+  {
+   "full": "/images/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/0.webp",
+   "thumb": "/thumbs/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/0.webp",
+   "width": 580,
+   "height": 580
+  },
+  {
+   "full": "/images/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/1.webp",
+   "thumb": "/thumbs/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/1.webp",
+   "width": 580,
+   "height": 580
+  },
+  {
+   "full": "/images/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/2.webp",
+   "thumb": "/thumbs/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/2.webp",
+   "width": 580,
+   "height": 580
+  },
+  {
+   "full": "/images/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/3.webp",
+   "thumb": "/thumbs/macnab.eu/vare/2968-mauser-mauser-7x64-m-jena-3-12x56/3.webp",
+   "width": 580,
+   "height": 580
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "dfc1f089-21d3-41ea-ae26-313c117e06e1",
+ "detail_id": "5bdea4bfb75d5cff",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/dfc1f089-21d3-41ea-ae26-313c117e06e1/remington-308",
+ "title": "Remington 308",
+ "price_dkk": 3800,
+ "weapon_type": "Jagtriffel",
+ "brand": "Remington",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-11-30",
+ "age_days": 0,
+ "postnummer": "5474",
+ "by": "Veflinge",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/dfc1f089-21d3-41ea-ae26-313c117e06e1/0.webp",
+ "image_count": 4,
+ "lat": 55.46255574,
+ "lon": 10.14425746,
+ "description": "Fin riffel sælges da ny er købt. \nMonteret med vertical 2-12x50ir\nGevind til lyddæmper\n4 skuds magasin",
+ "images": [
+  {
+   "full": "/images/dfc1f089-21d3-41ea-ae26-313c117e06e1/0.webp",
+   "thumb": "/thumbs/dfc1f089-21d3-41ea-ae26-313c117e06e1/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/dfc1f089-21d3-41ea-ae26-313c117e06e1/1.webp",
+   "thumb": "/thumbs/dfc1f089-21d3-41ea-ae26-313c117e06e1/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/dfc1f089-21d3-41ea-ae26-313c117e06e1/2.webp",
+   "thumb": "/thumbs/dfc1f089-21d3-41ea-ae26-313c117e06e1/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/dfc1f089-21d3-41ea-ae26-313c117e06e1/3.webp",
+   "thumb": "/thumbs/dfc1f089-21d3-41ea-ae26-313c117e06e1/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
