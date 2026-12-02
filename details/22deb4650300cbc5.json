@@ -1,0 +1,51 @@
+{
+ "id": "cb96a851-1e3c-49ed-bc99-d6e4163771b8",
+ "detail_id": "22deb4650300cbc5",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cb96a851-1e3c-49ed-bc99-d6e4163771b8/flot-spansk-jagtgevaer-o-u",
+ "title": "Flot spansk jagtgevær O/U",
+ "price_dkk": 4500,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "7900",
+ "by": "Nykøbing M",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/cb96a851-1e3c-49ed-bc99-d6e4163771b8/0.webp",
+ "image_count": 4,
+ "lat": 56.7909307,
+ "lon": 8.80307523,
+ "description": "Rigtig fin  spansk  FELIX SARASQUETA jagtgevær O/U Med ejektor, singletrigger i fin stand kaliber 12/70\nSkal afhentes mod forvisning af jagttegn",
+ "images": [
+  {
+   "full": "/images/cb96a851-1e3c-49ed-bc99-d6e4163771b8/0.webp",
+   "thumb": "/thumbs/cb96a851-1e3c-49ed-bc99-d6e4163771b8/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb96a851-1e3c-49ed-bc99-d6e4163771b8/1.webp",
+   "thumb": "/thumbs/cb96a851-1e3c-49ed-bc99-d6e4163771b8/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb96a851-1e3c-49ed-bc99-d6e4163771b8/2.webp",
+   "thumb": "/thumbs/cb96a851-1e3c-49ed-bc99-d6e4163771b8/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb96a851-1e3c-49ed-bc99-d6e4163771b8/3.webp",
+   "thumb": "/thumbs/cb96a851-1e3c-49ed-bc99-d6e4163771b8/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

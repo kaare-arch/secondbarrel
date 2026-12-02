@@ -1,0 +1,73 @@
+{
+ "id": "c5116526-fae7-425b-8e15-d6b37ec206c8",
+ "detail_id": "de22997630367ded",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c5116526-fae7-425b-8e15-d6b37ec206c8/beretta-692-sporting",
+ "title": "Beretta 692 Sporting",
+ "price_dkk": 19000,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "4850",
+ "by": "Stubbekøbing",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/0.webp",
+ "image_count": 8,
+ "lat": 54.86515744,
+ "lon": 12.03151803,
+ "description": "Flot og velholdt 692 med 76 cm løb. Beavertail forskæfte. Org. forskæfte samt kuffert medfølger.",
+ "images": [
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/0.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/1.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/2.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/3.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/4.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/5.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/6.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c5116526-fae7-425b-8e15-d6b37ec206c8/7.webp",
+   "thumb": "/thumbs/c5116526-fae7-425b-8e15-d6b37ec206c8/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

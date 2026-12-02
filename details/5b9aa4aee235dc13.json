@@ -1,0 +1,31 @@
+{
+ "id": "e508c796-3940-4e2f-9cfa-d78e32445226",
+ "detail_id": "5b9aa4aee235dc13",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e508c796-3940-4e2f-9cfa-d78e32445226/benjamin-luftpistol",
+ "title": "Benjamin luftpistol",
+ "price_dkk": 600,
+ "weapon_type": "Pistol",
+ "brand": "Crosman",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "7100",
+ "by": "Vejle",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/e508c796-3940-4e2f-9cfa-d78e32445226/0.webp",
+ "image_count": 1,
+ "lat": 55.68014643,
+ "lon": 9.48737505,
+ "description": "Nitro piston.",
+ "images": [
+  {
+   "full": "/images/e508c796-3940-4e2f-9cfa-d78e32445226/0.webp",
+   "thumb": "/thumbs/e508c796-3940-4e2f-9cfa-d78e32445226/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

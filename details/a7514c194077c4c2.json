@@ -1,0 +1,39 @@
+{
+ "id": "06cc08d4-3fff-4a67-b021-5dfcb7d68808",
+ "detail_id": "a7514c194077c4c2",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/06cc08d4-3fff-4a67-b021-5dfcb7d68808/maverick-model-88-12-76",
+ "title": "Maverick model 88 12/76",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": "Mossberg",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "4174",
+ "by": "Jystrup Midtsj",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/06cc08d4-3fff-4a67-b021-5dfcb7d68808/0.webp",
+ "image_count": 2,
+ "lat": 55.52537395,
+ "lon": 11.85552289,
+ "description": "Maverick 88 – kaliber 12 – Camo\nSpecifikationer:\nFabrikat: Maverick (Mossberg)\nModel: 88\nKaliber: 12\nType: Pumpgun (pump-action haglgevær)\nFinish: Camouflagemalet\nStand: brugt\nPris: 2500\nOverdragelse forudsætter gyldig jagttegn eller relevant våbentilladelse samt overholdelse af gældende lovgivning.",
+ "images": [
+  {
+   "full": "/images/06cc08d4-3fff-4a67-b021-5dfcb7d68808/0.webp",
+   "thumb": "/thumbs/06cc08d4-3fff-4a67-b021-5dfcb7d68808/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/06cc08d4-3fff-4a67-b021-5dfcb7d68808/1.webp",
+   "thumb": "/thumbs/06cc08d4-3fff-4a67-b021-5dfcb7d68808/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46",
+ "detail_id": "8f1ee6c0b115a3fb",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/baikal-12-89-nr-153",
+ "title": "Baikal  12,89  nr 153",
+ "price_dkk": 4000,
+ "weapon_type": "Haglgevær",
+ "brand": "Baikal",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "7700",
+ "by": "Thisted",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/0.webp",
+ "image_count": 3,
+ "lat": 56.98615967,
+ "lon": 8.56134224,
+ "description": "Fin stand ikke brugt meget og ikke skudt meget ikke brugt på fjorden + den gode af dem Nr 153 med 3 stk chokes .. kræver jagttegn",
+ "images": [
+  {
+   "full": "/images/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/0.webp",
+   "thumb": "/thumbs/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/1.webp",
+   "thumb": "/thumbs/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/2.webp",
+   "thumb": "/thumbs/4805f688-8ec3-4bf4-a37a-2e0a2fcd5d46/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "c3d239b8-a765-47a2-ba92-755745a9d682",
+ "detail_id": "3c98b3370ae7c718",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c3d239b8-a765-47a2-ba92-755745a9d682/marlinxt-17-vr-17hmr",
+ "title": "MarlinXT-17 VR 17hmr",
+ "price_dkk": 3000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Marlin",
+ "calibers": [
+  ".17 HMR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-01",
+ "age_days": 1,
+ "postnummer": "4174",
+ "by": "Jystrup Midtsj",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/0.webp",
+ "image_count": 7,
+ "lat": 55.52537395,
+ "lon": 11.85552289,
+ "description": "Marlin XT-17 VR – .17 HMR\nSpecifikationer:\nFabrikat: Marlin\nModel: XT-17 VR\nKaliber: .17 HMR\nSkæfte: Sort kunststof\nPibe: Varmint med gevind\nLyddæmper: Medfølger\nOptik: Buck Commander 4-16x44\nStand: Brugt, men i god stand\nPrisoplysninger:\nUden optik: 3.000 kr.\nMed optik: 5.000 kr.\nOverdragelse forudsætter gyldig våbentilladelse og overholdelse af gældende lovgivning.",
+ "images": [
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/0.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/1.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/2.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/3.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/4.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/5.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d239b8-a765-47a2-ba92-755745a9d682/6.webp",
+   "thumb": "/thumbs/c3d239b8-a765-47a2-ba92-755745a9d682/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
