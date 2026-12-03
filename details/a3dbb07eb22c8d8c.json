@@ -1,0 +1,51 @@
+{
+ "id": "ce0c6c6e-e487-4078-a55f-dc184c1da191",
+ "detail_id": "a3dbb07eb22c8d8c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ce0c6c6e-e487-4078-a55f-dc184c1da191/aya-the-hunters-gun-ltd-12-70",
+ "title": "AYA The Hunters Gun LTD 12/70",
+ "price_dkk": 400,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "8240",
+ "by": "Risskov",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/ce0c6c6e-e487-4078-a55f-dc184c1da191/0.webp",
+ "image_count": 4,
+ "lat": 56.20013895,
+ "lon": 10.22772666,
+ "description": "AYA haglgevær i kaliber 12/70 sælges. \nVåbnet fremstår i brugt stand, med lidt slør.\n68 cm løb, 36,5 fra bagkappe til forreste aftrækker. 1/2 - 1/2 trangboret\n\nSælges som beset til køber med tilladelse",
+ "images": [
+  {
+   "full": "/images/ce0c6c6e-e487-4078-a55f-dc184c1da191/0.webp",
+   "thumb": "/thumbs/ce0c6c6e-e487-4078-a55f-dc184c1da191/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ce0c6c6e-e487-4078-a55f-dc184c1da191/1.webp",
+   "thumb": "/thumbs/ce0c6c6e-e487-4078-a55f-dc184c1da191/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ce0c6c6e-e487-4078-a55f-dc184c1da191/2.webp",
+   "thumb": "/thumbs/ce0c6c6e-e487-4078-a55f-dc184c1da191/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ce0c6c6e-e487-4078-a55f-dc184c1da191/3.webp",
+   "thumb": "/thumbs/ce0c6c6e-e487-4078-a55f-dc184c1da191/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

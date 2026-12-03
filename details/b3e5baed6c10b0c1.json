@@ -1,0 +1,45 @@
+{
+ "id": "a15b5724-b12a-48af-8088-22eb7478db1e",
+ "detail_id": "b3e5baed6c10b0c1",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/a15b5724-b12a-48af-8088-22eb7478db1e/tikka-t3x-lite-i-308",
+ "title": "Tikka t3x lite i 308",
+ "price_dkk": 15000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "4250",
+ "by": "Fuglebjerg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/a15b5724-b12a-48af-8088-22eb7478db1e/0.webp",
+ "image_count": 3,
+ "lat": 55.31864081,
+ "lon": 11.55229442,
+ "description": "Tikka T3x Lite i .308 Win sælges\n\nRiflen har skudt højst 200 skud og er monteret i et andet skæfte. Det originale Tikka-skæfte og en Nielsen Sonic-lyddæmper følger med.\n\nPris 15.000 kr.\n\nSend gerne en besked, hvis du er interesseret eller vil se flere billeder.\nFremvises kun ved billed id og  gyldigt jagttegn",
+ "images": [
+  {
+   "full": "/images/a15b5724-b12a-48af-8088-22eb7478db1e/0.webp",
+   "thumb": "/thumbs/a15b5724-b12a-48af-8088-22eb7478db1e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a15b5724-b12a-48af-8088-22eb7478db1e/1.webp",
+   "thumb": "/thumbs/a15b5724-b12a-48af-8088-22eb7478db1e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/a15b5724-b12a-48af-8088-22eb7478db1e/2.webp",
+   "thumb": "/thumbs/a15b5724-b12a-48af-8088-22eb7478db1e/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

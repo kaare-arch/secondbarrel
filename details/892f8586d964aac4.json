@@ -1,0 +1,57 @@
+{
+ "id": "96b99d5c-2668-49eb-98ab-2e04c291bd50",
+ "detail_id": "892f8586d964aac4",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/96b99d5c-2668-49eb-98ab-2e04c291bd50/savage-93-17hmr",
+ "title": "Savage 93  17hmr.",
+ "price_dkk": 3000,
+ "weapon_type": "Salonriffel",
+ "brand": "Savage",
+ "calibers": [
+  ".17 HMR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "9490",
+ "by": "Pandrup",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/0.webp",
+ "image_count": 5,
+ "lat": 57.20322836,
+ "lon": 9.65450807,
+ "description": "Rigtig fin salonriffel, fejler ingenting.\nSælges da jeg ikke får den brugt.\nKikkert: 3-12 x 56 barska\n5-skudsmagasin.\nAlt på billedet medfølger.",
+ "images": [
+  {
+   "full": "/images/96b99d5c-2668-49eb-98ab-2e04c291bd50/0.webp",
+   "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/96b99d5c-2668-49eb-98ab-2e04c291bd50/1.webp",
+   "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/96b99d5c-2668-49eb-98ab-2e04c291bd50/2.webp",
+   "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/96b99d5c-2668-49eb-98ab-2e04c291bd50/3.webp",
+   "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/96b99d5c-2668-49eb-98ab-2e04c291bd50/4.webp",
+   "thumb": "/thumbs/96b99d5c-2668-49eb-98ab-2e04c291bd50/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

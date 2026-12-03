@@ -1,0 +1,43 @@
+{
+ "id": "4a4e689c-c813-4fea-bfc2-38b2881a74f0",
+ "detail_id": "71863f4352509103",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4a4e689c-c813-4fea-bfc2-38b2881a74f0/smith-and-wesson-686-revolver",
+ "title": "Smith and Wesson 686 revolver",
+ "price_dkk": 7000,
+ "weapon_type": "Revolver",
+ "brand": "Smith & Wesson",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "4700",
+ "by": "Næstved",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/4a4e689c-c813-4fea-bfc2-38b2881a74f0/0.webp",
+ "image_count": 3,
+ "lat": 55.18747659,
+ "lon": 11.83193497,
+ "description": "Smith and Wesson 686 6\", .357/.38\nSpeciallavet skæfte i Padauk træ",
+ "images": [
+  {
+   "full": "/images/4a4e689c-c813-4fea-bfc2-38b2881a74f0/0.webp",
+   "thumb": "/thumbs/4a4e689c-c813-4fea-bfc2-38b2881a74f0/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4a4e689c-c813-4fea-bfc2-38b2881a74f0/1.webp",
+   "thumb": "/thumbs/4a4e689c-c813-4fea-bfc2-38b2881a74f0/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4a4e689c-c813-4fea-bfc2-38b2881a74f0/2.webp",
+   "thumb": "/thumbs/4a4e689c-c813-4fea-bfc2-38b2881a74f0/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

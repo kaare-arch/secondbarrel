@@ -1,0 +1,31 @@
+{
+ "id": "9e879ce8-ed90-4436-a01b-a9b1a641c787",
+ "detail_id": "519ec10e68ca7ab1",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/9e879ce8-ed90-4436-a01b-a9b1a641c787/simson-suhl",
+ "title": "Simson Suhl",
+ "price_dkk": 7500,
+ "weapon_type": "Haglgevær",
+ "brand": "Simson",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "8380",
+ "by": "Trige",
+ "stand_gg": null,
+ "thumb": "/thumbs/9e879ce8-ed90-4436-a01b-a9b1a641c787/0.webp",
+ "image_count": 1,
+ "lat": 56.27022295,
+ "lon": 10.16086107,
+ "description": "Som ny\nOver gemt model\nFast boring 1/4 &1/2\nServiceret og gennemgået ved våbensmed.",
+ "images": [
+  {
+   "full": "/images/9e879ce8-ed90-4436-a01b-a9b1a641c787/0.webp",
+   "thumb": "/thumbs/9e879ce8-ed90-4436-a01b-a9b1a641c787/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

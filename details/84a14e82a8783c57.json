@@ -4,11 +4,13 @@
  "source": "jagtliv.dk",
  "source_label": "Jagtliv",
  "url": "https://jagtliv.dk/vare/aya-no-4-2/",
- "title": "AYA No.4",
- "price_dkk": 13500,
+ "title": "AYA No.4, kal. 12/70",
+ "price_dkk": 12000,
  "weapon_type": "Haglgevær",
  "brand": "AyA",
- "calibers": [],
+ "calibers": [
+  "12/70"
+ ],
  "is_dealer": true,
  "listed_date": null,
  "age_days": null,

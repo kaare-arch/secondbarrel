@@ -1,0 +1,43 @@
+{
+ "id": "1ae8e592-9dcc-4e2a-8007-f80e7045cdd8",
+ "detail_id": "03c6b9aa8d7dbc2c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/smith-and-wesson-617-revolver",
+ "title": "Smith and Wesson 617 revolver",
+ "price_dkk": 7000,
+ "weapon_type": "Revolver",
+ "brand": "Smith & Wesson",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "4700",
+ "by": "Næstved",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/0.webp",
+ "image_count": 3,
+ "lat": 55.18747659,
+ "lon": 11.83193497,
+ "description": "Smith and Wesson 617 6\", 6 skuds .22\nSpeciallavet skæfte i Padauk træ",
+ "images": [
+  {
+   "full": "/images/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/0.webp",
+   "thumb": "/thumbs/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/1.webp",
+   "thumb": "/thumbs/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/2.webp",
+   "thumb": "/thumbs/1ae8e592-9dcc-4e2a-8007-f80e7045cdd8/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

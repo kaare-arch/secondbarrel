@@ -1,0 +1,49 @@
+{
+ "id": "da3c2d6f-ec7d-4daf-b885-fe2255d372be",
+ "detail_id": "dde6b33c4ef1cf95",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/da3c2d6f-ec7d-4daf-b885-fe2255d372be/2-stk-s-w-revolvere",
+ "title": "2 stk S&W revolvere",
+ "price_dkk": 13000,
+ "weapon_type": "Revolver",
+ "brand": "Smith & Wesson",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "4700",
+ "by": "Næstved",
+ "stand_gg": null,
+ "thumb": "/thumbs/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+ "image_count": 4,
+ "lat": 55.18747659,
+ "lon": 11.83193497,
+ "description": "Smith and Wesson 686 .357 og Smith and Wesson 617 .22\nBegge 6 \" og 6 skuds\nSælges evt samlet",
+ "images": [
+  {
+   "full": "/images/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "thumb": "/thumbs/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "thumb": "/thumbs/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "thumb": "/thumbs/da3c2d6f-ec7d-4daf-b885-fe2255d372be/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/da3c2d6f-ec7d-4daf-b885-fe2255d372be/3.webp",
+   "thumb": "/thumbs/da3c2d6f-ec7d-4daf-b885-fe2255d372be/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

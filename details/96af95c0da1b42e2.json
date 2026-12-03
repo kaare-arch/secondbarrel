@@ -1,0 +1,69 @@
+{
+ "id": "28418bf3-6432-4154-a7fb-030166f62652",
+ "detail_id": "96af95c0da1b42e2",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/28418bf3-6432-4154-a7fb-030166f62652/rossler-titan-6-6-5-x-55",
+ "title": "Rössler Titan 6 6,5 x 55",
+ "price_dkk": 5500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Rössler",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-02",
+ "age_days": 0,
+ "postnummer": "9490",
+ "by": "Pandrup",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/0.webp",
+ "image_count": 7,
+ "lat": 57.20322836,
+ "lon": 9.65450807,
+ "description": "Fin Titan 6 med vekselpipe. \nSælges grundet arv af ny riffel.\nKiggert: Bushnell Elite 3200\nSælges med ca 70+ trænings ammunition.\n3 skud magasin.",
+ "images": [
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/0.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/1.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/2.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/3.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/4.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/5.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/28418bf3-6432-4154-a7fb-030166f62652/6.webp",
+   "thumb": "/thumbs/28418bf3-6432-4154-a7fb-030166f62652/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
