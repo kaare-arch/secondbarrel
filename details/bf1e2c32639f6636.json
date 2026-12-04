@@ -1,0 +1,58 @@
+{
+ "id": "8b11469c-df37-4258-bbee-1e7c32785553",
+ "detail_id": "bf1e2c32639f6636",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/8b11469c-df37-4258-bbee-1e7c32785553/sako-75-synthetic-stainless",
+ "title": "Sako 75 Synthetic Stainless",
+ "price_dkk": 14900,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sako",
+ "calibers": [
+  ".22-250",
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-03",
+ "age_days": 0,
+ "postnummer": "6623",
+ "by": "Vorbasse",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/0.webp",
+ "image_count": 5,
+ "lat": 55.63499139,
+ "lon": 9.09958348,
+ "description": "Sako 75 SS I rigtig god stand. Riflen har påmonteret Luther Walther Matchpipe i kaliber 308 Win.\n\nDer medfølger:\nOriginal vekselpipe 22-250\nNightForce NXS 5.5-22x56\nLyddæmper\nMundingsbremse\nSako Optilock montage 30 mm.\n\nSalg og overdragelse sker under hensyntagen til gældende lovgivning.",
+ "images": [
+  {
+   "full": "/images/8b11469c-df37-4258-bbee-1e7c32785553/0.webp",
+   "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8b11469c-df37-4258-bbee-1e7c32785553/1.webp",
+   "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8b11469c-df37-4258-bbee-1e7c32785553/2.webp",
+   "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8b11469c-df37-4258-bbee-1e7c32785553/3.webp",
+   "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8b11469c-df37-4258-bbee-1e7c32785553/4.webp",
+   "thumb": "/thumbs/8b11469c-df37-4258-bbee-1e7c32785553/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "c7691cf6-0e32-404d-ab2e-30872ddfa709",
+ "detail_id": "eb2e6f44d7defb34",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c7691cf6-0e32-404d-ab2e-30872ddfa709/sauer-202-i-flot-stand",
+ "title": "Sauer 202 i flot stand",
+ "price_dkk": 12000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-03",
+ "age_days": 0,
+ "postnummer": "4300",
+ "by": "Holbæk",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/c7691cf6-0e32-404d-ab2e-30872ddfa709/0.webp",
+ "image_count": 2,
+ "lat": 55.69140735,
+ "lon": 11.68585053,
+ "description": "Velskydende Sauer 202 i flot stand, cal. 308 Win, med vekselpibe, løst magasin og sigtekikkert Zeiss Diavari 3-12x56\nOriginalt Sauer-etui medfølger",
+ "images": [
+  {
+   "full": "/images/c7691cf6-0e32-404d-ab2e-30872ddfa709/0.webp",
+   "thumb": "/thumbs/c7691cf6-0e32-404d-ab2e-30872ddfa709/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c7691cf6-0e32-404d-ab2e-30872ddfa709/1.webp",
+   "thumb": "/thumbs/c7691cf6-0e32-404d-ab2e-30872ddfa709/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
