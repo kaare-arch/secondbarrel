@@ -1,0 +1,51 @@
+{
+ "id": "73c62a6a-1cb5-4ff7-abf7-6278918f7330",
+ "detail_id": "2d36445651c232d8",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/73c62a6a-1cb5-4ff7-abf7-6278918f7330/poldi-special-steel",
+ "title": "Poldi special steel",
+ "price_dkk": 1500,
+ "weapon_type": "Haglgevær",
+ "brand": "CZ",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-07",
+ "age_days": 2,
+ "postnummer": "4262",
+ "by": "Sandved",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/73c62a6a-1cb5-4ff7-abf7-6278918f7330/0.webp",
+ "image_count": 4,
+ "lat": 55.25079677,
+ "lon": 11.528121,
+ "description": "Brno 12/70 over under , med dobbelt aftræk og automatsikring\nsvarer kun på sms [tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/73c62a6a-1cb5-4ff7-abf7-6278918f7330/0.webp",
+   "thumb": "/thumbs/73c62a6a-1cb5-4ff7-abf7-6278918f7330/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/73c62a6a-1cb5-4ff7-abf7-6278918f7330/1.webp",
+   "thumb": "/thumbs/73c62a6a-1cb5-4ff7-abf7-6278918f7330/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/73c62a6a-1cb5-4ff7-abf7-6278918f7330/2.webp",
+   "thumb": "/thumbs/73c62a6a-1cb5-4ff7-abf7-6278918f7330/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/73c62a6a-1cb5-4ff7-abf7-6278918f7330/3.webp",
+   "thumb": "/thumbs/73c62a6a-1cb5-4ff7-abf7-6278918f7330/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

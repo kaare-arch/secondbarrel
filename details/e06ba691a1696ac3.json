@@ -1,0 +1,39 @@
+{
+ "id": "jfskive.dk/products/browning-725-game-brugt",
+ "detail_id": "e06ba691a1696ac3",
+ "source": "jfskive.dk",
+ "source_label": "JF Skive",
+ "url": "https://jfskive.dk/products/browning-725-game-brugt",
+ "title": "Browning 725 Game (Brugt)",
+ "price_dkk": 21495,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": true,
+ "listed_date": "2026-11-10",
+ "age_days": null,
+ "postnummer": "7800",
+ "by": "Skive",
+ "stand_gg": null,
+ "thumb": "/thumbs/jfskive.dk/products/browning-725-game-brugt/0.webp",
+ "image_count": 2,
+ "lat": 56.46317549,
+ "lon": 8.99505562,
+ "description": "Kal. 12-76 76 cm. løb Udskiftelige chokes Singletrigger Løbsvælger Er som ny",
+ "images": [
+  {
+   "full": "/images/jfskive.dk/products/browning-725-game-brugt/0.jpg",
+   "thumb": "/thumbs/jfskive.dk/products/browning-725-game-brugt/0.webp",
+   "width": 1600,
+   "height": 971
+  },
+  {
+   "full": "/images/jfskive.dk/products/browning-725-game-brugt/1.jpg",
+   "thumb": "/thumbs/jfskive.dk/products/browning-725-game-brugt/1.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ]
+}

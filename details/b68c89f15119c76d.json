@@ -1,0 +1,51 @@
+{
+ "id": "147c71c3-8103-4a40-b93c-a2cb8d7c6ce0",
+ "detail_id": "b68c89f15119c76d",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/dobbelriffel-blaser-bb-classic-links",
+ "title": "DOBBELRIFFEL BLASER BB CLASSIC LINKS",
+ "price_dkk": 45000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Blaser",
+ "calibers": [
+  "9,3x74R"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-07",
+ "age_days": 2,
+ "postnummer": "3480",
+ "by": "Fredensborg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/0.webp",
+ "image_count": 4,
+ "lat": 55.97086354,
+ "lon": 12.40200836,
+ "description": "BLASER BB CLASSIC DOBBELTRIFFEL I KAL 9.3X74R LUXUS (KAT 5 TRÆ),  FREMTÆDER SOM NY LIDT BRUGT",
+ "images": [
+  {
+   "full": "/images/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/0.webp",
+   "thumb": "/thumbs/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/1.webp",
+   "thumb": "/thumbs/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/2.webp",
+   "thumb": "/thumbs/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/3.webp",
+   "thumb": "/thumbs/147c71c3-8103-4a40-b93c-a2cb8d7c6ce0/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

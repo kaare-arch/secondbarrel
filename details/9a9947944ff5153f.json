@@ -1,0 +1,49 @@
+{
+ "id": "cfc73bd5-c143-44b8-b331-2457172eeabf",
+ "detail_id": "9a9947944ff5153f",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cfc73bd5-c143-44b8-b331-2457172eeabf/winchester-sx4-med-aimpoint-acro-s-2",
+ "title": "Winchester SX4 Med Aimpoint Acro S-2",
+ "price_dkk": 12000,
+ "weapon_type": "Haglgevær",
+ "brand": "Winchester",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-05",
+ "age_days": 4,
+ "postnummer": "8230",
+ "by": "Åbyhøj",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/cfc73bd5-c143-44b8-b331-2457172eeabf/0.webp",
+ "image_count": 4,
+ "lat": 56.15196052,
+ "lon": 10.1605019,
+ "description": "Winchester SX4 Med Aimpoint Acro S-2 Næsten som ny, har været på bane 3 gange",
+ "images": [
+  {
+   "full": "/images/cfc73bd5-c143-44b8-b331-2457172eeabf/0.webp",
+   "thumb": "/thumbs/cfc73bd5-c143-44b8-b331-2457172eeabf/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cfc73bd5-c143-44b8-b331-2457172eeabf/1.webp",
+   "thumb": "/thumbs/cfc73bd5-c143-44b8-b331-2457172eeabf/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cfc73bd5-c143-44b8-b331-2457172eeabf/2.webp",
+   "thumb": "/thumbs/cfc73bd5-c143-44b8-b331-2457172eeabf/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cfc73bd5-c143-44b8-b331-2457172eeabf/3.webp",
+   "thumb": "/thumbs/cfc73bd5-c143-44b8-b331-2457172eeabf/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

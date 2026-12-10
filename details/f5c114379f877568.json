@@ -1,0 +1,69 @@
+{
+ "id": "4c37d457-2509-4efb-807c-a05567c74e78",
+ "detail_id": "f5c114379f877568",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4c37d457-2509-4efb-807c-a05567c74e78/tikka-t3-cal-6-5x55-produceret-i-finland",
+ "title": "Tikka T3 cal. 6,5x55 produceret i Finland",
+ "price_dkk": 8900,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-06",
+ "age_days": 3,
+ "postnummer": "6621",
+ "by": "Gesten",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/0.webp",
+ "image_count": 7,
+ "lat": 55.53607493,
+ "lon": 9.1837296,
+ "description": "Med Meopta Artemis 2100 med forstørrelse 3-12*50 og belyst trådkors. QR quick-montage så kikkerten kan tages af ved rejse m.m.\nRiffel og kikkert er fra 2007 og har skudt max 50 skud og har tilhørt vores morfar.\nDen skyder hul i hul på 100 m.\nIngen gevind til lyddæmper.\nPæn og velholdt",
+ "images": [
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/0.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/1.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/2.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/3.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/4.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/5.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4c37d457-2509-4efb-807c-a05567c74e78/6.webp",
+   "thumb": "/thumbs/4c37d457-2509-4efb-807c-a05567c74e78/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

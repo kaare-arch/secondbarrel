@@ -1,0 +1,75 @@
+{
+ "id": "c63faea5-dd64-46ab-a84e-0066789fc5bd",
+ "detail_id": "9ae86ca4fe67a11e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c63faea5-dd64-46ab-a84e-0066789fc5bd/rizzini-marcheno-12-76-fra-italien",
+ "title": "Rizzini Marcheno 12/76 fra Italien",
+ "price_dkk": 3900,
+ "weapon_type": "Haglgevær",
+ "brand": "Rizzini",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-06",
+ "age_days": 3,
+ "postnummer": "6621",
+ "by": "Gesten",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/0.webp",
+ "image_count": 8,
+ "lat": 55.53607493,
+ "lon": 9.1837296,
+ "description": "Flot og nydeligt jagtgevær med løbsvælger, ejector og rembøjler. Trangboring ¼ og ½.\nløb 70 cm, skæfte 43 cm, total 114 cm, Trykprøvet til 1320 kg.\nLille afskalning på skæftet under pistolgreb.",
+ "images": [
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/0.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/1.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/2.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/3.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/4.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/5.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/6.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c63faea5-dd64-46ab-a84e-0066789fc5bd/7.webp",
+   "thumb": "/thumbs/c63faea5-dd64-46ab-a84e-0066789fc5bd/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

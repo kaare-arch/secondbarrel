@@ -1,0 +1,51 @@
+{
+ "id": "ad7ad327-0e3a-4500-beae-1fc8ec631b1a",
+ "detail_id": "66a8a4388a21d318",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/haglgevaer-12-70",
+ "title": "Haglgevær 12/70",
+ "price_dkk": 1200,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-05",
+ "age_days": 4,
+ "postnummer": "8500",
+ "by": "Grenaa",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/0.webp",
+ "image_count": 4,
+ "lat": 56.42794759,
+ "lon": 10.84475511,
+ "description": "FELIX SARASQUETA - Pioneer \nPænt haglgevær sælges",
+ "images": [
+  {
+   "full": "/images/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/0.webp",
+   "thumb": "/thumbs/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/1.webp",
+   "thumb": "/thumbs/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/2.webp",
+   "thumb": "/thumbs/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/3.webp",
+   "thumb": "/thumbs/ad7ad327-0e3a-4500-beae-1fc8ec631b1a/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

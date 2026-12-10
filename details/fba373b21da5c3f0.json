@@ -1,0 +1,45 @@
+{
+ "id": "00659300-70d5-431c-8659-ad66cc61041a",
+ "detail_id": "fba373b21da5c3f0",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/00659300-70d5-431c-8659-ad66cc61041a/tikka-m695-riffel-cal-6-5x55",
+ "title": "Tikka M695 riffel cal. 6,5x55",
+ "price_dkk": 4000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-05",
+ "age_days": 4,
+ "postnummer": "6000",
+ "by": "Kolding",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/00659300-70d5-431c-8659-ad66cc61041a/0.webp",
+ "image_count": 3,
+ "lat": 55.51102382,
+ "lon": 9.44363216,
+ "description": "Riffel står super flot.  Skudt ca. 50 skud +- Der medfølger 3 og 5 skuds magasiner, 26 mm. montage der blandt andet passer til Leupold kikkert.\nJagt ammunition blyfri og almindelig samt spidsskarp kan medfølge mod merpris. Her kan du gøre et rigtig godt køb. Fantastisk god riffel til en skarp pris.",
+ "images": [
+  {
+   "full": "/images/00659300-70d5-431c-8659-ad66cc61041a/0.webp",
+   "thumb": "/thumbs/00659300-70d5-431c-8659-ad66cc61041a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00659300-70d5-431c-8659-ad66cc61041a/1.webp",
+   "thumb": "/thumbs/00659300-70d5-431c-8659-ad66cc61041a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/00659300-70d5-431c-8659-ad66cc61041a/2.webp",
+   "thumb": "/thumbs/00659300-70d5-431c-8659-ad66cc61041a/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

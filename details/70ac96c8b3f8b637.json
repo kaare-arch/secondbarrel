@@ -1,0 +1,57 @@
+{
+ "id": "473a3b7b-59a8-4e0b-a46b-b54a9e165508",
+ "detail_id": "70ac96c8b3f8b637",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/473a3b7b-59a8-4e0b-a46b-b54a9e165508/winchester-model-70-kaliber-30-06",
+ "title": "Winchester model 70 kaliber 30-06",
+ "price_dkk": 2000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Winchester",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-09",
+ "age_days": 0,
+ "postnummer": "6840",
+ "by": "Oksbøl",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/0.webp",
+ "image_count": 5,
+ "lat": 55.6384308,
+ "lon": 8.24132125,
+ "description": "Rigtig fin og velskydende riffel til pengene. Lyddæmper fra Nielsen Sonic medfølger. Brugsspor skal forventes men kun kosmetiske. \nHvis Bipod ønskes kan denne også medkøbes for mer pris.",
+ "images": [
+  {
+   "full": "/images/473a3b7b-59a8-4e0b-a46b-b54a9e165508/0.webp",
+   "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/473a3b7b-59a8-4e0b-a46b-b54a9e165508/1.webp",
+   "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/473a3b7b-59a8-4e0b-a46b-b54a9e165508/2.webp",
+   "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/473a3b7b-59a8-4e0b-a46b-b54a9e165508/3.webp",
+   "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/473a3b7b-59a8-4e0b-a46b-b54a9e165508/4.webp",
+   "thumb": "/thumbs/473a3b7b-59a8-4e0b-a46b-b54a9e165508/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

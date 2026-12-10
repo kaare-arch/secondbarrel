@@ -1,0 +1,57 @@
+{
+ "id": "b60ea130-2e4e-4cba-b7ee-10e09f918af6",
+ "detail_id": "6450743230c9d9c6",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/b60ea130-2e4e-4cba-b7ee-10e09f918af6/parker-hale-308w-m-leupold-kikkert-daemper",
+ "title": "Parker Hale 308w M. Leupold kikkert+Dæmper",
+ "price_dkk": 4000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Parker-Hale",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-07",
+ "age_days": 2,
+ "postnummer": "7451",
+ "by": "Sunds",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/0.webp",
+ "image_count": 5,
+ "lat": 56.22960774,
+ "lon": 9.02585964,
+ "description": "Velholdt Parker Hale riffel i kaliber 308w \n\nKommer med Leupold kikkert european 30. 3-9x50. Kikkert har fået monteret QR montage. \n\nSonic Nielsen Paradox 40 lyddæmper \n\nNæsten ny læderrem \n\n\nRiffelen kan besigtiges i Jagt og fiskeri Skive i følge aftale.",
+ "images": [
+  {
+   "full": "/images/b60ea130-2e4e-4cba-b7ee-10e09f918af6/0.webp",
+   "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b60ea130-2e4e-4cba-b7ee-10e09f918af6/1.webp",
+   "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b60ea130-2e4e-4cba-b7ee-10e09f918af6/2.webp",
+   "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b60ea130-2e4e-4cba-b7ee-10e09f918af6/3.webp",
+   "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b60ea130-2e4e-4cba-b7ee-10e09f918af6/4.webp",
+   "thumb": "/thumbs/b60ea130-2e4e-4cba-b7ee-10e09f918af6/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

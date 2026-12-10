@@ -1,0 +1,39 @@
+{
+ "id": "cb3c62f3-6898-4dbe-be10-32945ccba342",
+ "detail_id": "c1154356f8f48383",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cb3c62f3-6898-4dbe-be10-32945ccba342/browning-glatloebet-haglgevaer-12-76",
+ "title": "Browning glatløbet haglgevær 12/76",
+ "price_dkk": 15000,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-06",
+ "age_days": 3,
+ "postnummer": "2850",
+ "by": "Nærum",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/cb3c62f3-6898-4dbe-be10-32945ccba342/0.webp",
+ "image_count": 2,
+ "lat": 55.81751707,
+ "lon": 12.54388723,
+ "description": "Browning \nB525 game micro\nOver/under\nGlatløbet haglgevær \nKaliber 12/76\nTotallængde 112 cm\nPibelængde 71 cm\nAldrig brugt",
+ "images": [
+  {
+   "full": "/images/cb3c62f3-6898-4dbe-be10-32945ccba342/0.webp",
+   "thumb": "/thumbs/cb3c62f3-6898-4dbe-be10-32945ccba342/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb3c62f3-6898-4dbe-be10-32945ccba342/1.webp",
+   "thumb": "/thumbs/cb3c62f3-6898-4dbe-be10-32945ccba342/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

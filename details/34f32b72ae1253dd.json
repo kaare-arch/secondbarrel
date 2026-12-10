@@ -4,16 +4,14 @@
  "source": "gg",
  "source_label": "Gul og Gratis",
  "url": "https://www.guloggratis.dk/annonce/f0038f0f-ee0d-4834-84d6-02c2f10f0d5c/baikal-mp-153-12-89",
- "title": "Baikal MP-153 12/89",
+ "title": "Baikal MP-153. Som ny.",
  "price_dkk": 6000,
  "weapon_type": "Haglgevær",
  "brand": "Baikal",
- "calibers": [
-  "12/89"
- ],
+ "calibers": [],
  "is_dealer": false,
  "listed_date": "2026-12-02",
- "age_days": 1,
+ "age_days": 7,
  "postnummer": "8380",
  "by": "Trige",
  "stand_gg": null,
@@ -21,7 +19,7 @@
  "image_count": 1,
  "lat": 56.27022295,
  "lon": 10.16086107,
- "description": "Som ny\nOver gemt model\nOriginale chokes og justering nøgle.",
+ "description": "Over gemt model.\nOriginale chokes og justering nøgle.\nServiceret og gennemgået ved våbensmed.",
  "images": [
   {
    "full": "/images/f0038f0f-ee0d-4834-84d6-02c2f10f0d5c/0.webp",

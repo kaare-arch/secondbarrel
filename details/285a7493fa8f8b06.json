@@ -1,0 +1,39 @@
+{
+ "id": "514e0f9f-63d1-462e-b88e-dd90ceb919bf",
+ "detail_id": "285a7493fa8f8b06",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/514e0f9f-63d1-462e-b88e-dd90ceb919bf/brno-monte-carlo-308w",
+ "title": "Brno Monte Carlo 308W",
+ "price_dkk": 3500,
+ "weapon_type": "Jagtriffel",
+ "brand": "CZ",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-09",
+ "age_days": 0,
+ "postnummer": "8660",
+ "by": "Skanderborg",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/514e0f9f-63d1-462e-b88e-dd90ceb919bf/0.webp",
+ "image_count": 2,
+ "lat": 56.02388208,
+ "lon": 9.89235588,
+ "description": "Fin Riffel med Tasco 1 ,1/2 -6x44 kikkert\nEn del ammunition med!",
+ "images": [
+  {
+   "full": "/images/514e0f9f-63d1-462e-b88e-dd90ceb919bf/0.webp",
+   "thumb": "/thumbs/514e0f9f-63d1-462e-b88e-dd90ceb919bf/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/514e0f9f-63d1-462e-b88e-dd90ceb919bf/1.webp",
+   "thumb": "/thumbs/514e0f9f-63d1-462e-b88e-dd90ceb919bf/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

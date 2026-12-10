@@ -1,0 +1,43 @@
+{
+ "id": "f30dd77d-f6db-4078-adce-e7f4c253986a",
+ "detail_id": "1baaf61f13c2d911",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f30dd77d-f6db-4078-adce-e7f4c253986a/sti-edge-9mm-2011",
+ "title": "Sti Edge 9mm. 2011",
+ "price_dkk": 12000,
+ "weapon_type": "Pistol",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-06",
+ "age_days": 3,
+ "postnummer": "4900",
+ "by": "Nakskov",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/f30dd77d-f6db-4078-adce-e7f4c253986a/0.webp",
+ "image_count": 3,
+ "lat": 54.84738695,
+ "lon": 11.17998254,
+ "description": "Har denne STI Edge i 9mm\n\nSkyder rigtig godt,\nMen har købt ny.",
+ "images": [
+  {
+   "full": "/images/f30dd77d-f6db-4078-adce-e7f4c253986a/0.webp",
+   "thumb": "/thumbs/f30dd77d-f6db-4078-adce-e7f4c253986a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f30dd77d-f6db-4078-adce-e7f4c253986a/1.webp",
+   "thumb": "/thumbs/f30dd77d-f6db-4078-adce-e7f4c253986a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f30dd77d-f6db-4078-adce-e7f4c253986a/2.webp",
+   "thumb": "/thumbs/f30dd77d-f6db-4078-adce-e7f4c253986a/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

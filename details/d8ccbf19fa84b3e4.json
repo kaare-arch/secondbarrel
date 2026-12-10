@@ -1,0 +1,39 @@
+{
+ "id": "jfskive.dk/products/tikka-m55-med-kikkert",
+ "detail_id": "d8ccbf19fa84b3e4",
+ "source": "jfskive.dk",
+ "source_label": "JF Skive",
+ "url": "https://jfskive.dk/products/tikka-m55-med-kikkert",
+ "title": "Tikka M55 med kikkert (Brugt)",
+ "price_dkk": 6999,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": true,
+ "listed_date": "2026-11-10",
+ "age_days": null,
+ "postnummer": "7800",
+ "by": "Skive",
+ "stand_gg": null,
+ "thumb": "/thumbs/jfskive.dk/products/tikka-m55-med-kikkert/0.webp",
+ "image_count": 2,
+ "lat": 56.46317549,
+ "lon": 8.99505562,
+ "description": "Kal. 308 W Aftagelig 3 skuds magasin Roll over kindpude Rosentræsafslutninger EAW Svingmontage Ny Vector Grizzly 3-12x56 kikkert",
+ "images": [
+  {
+   "full": "/images/jfskive.dk/products/tikka-m55-med-kikkert/0.jpg",
+   "thumb": "/thumbs/jfskive.dk/products/tikka-m55-med-kikkert/0.webp",
+   "width": 1600,
+   "height": 1018
+  },
+  {
+   "full": "/images/jfskive.dk/products/tikka-m55-med-kikkert/1.jpg",
+   "thumb": "/thumbs/jfskive.dk/products/tikka-m55-med-kikkert/1.webp",
+   "width": 1600,
+   "height": 1200
+  }
+ ]
+}

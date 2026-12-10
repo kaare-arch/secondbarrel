@@ -1,0 +1,43 @@
+{
+ "id": "55ee8a11-5bec-4a14-9365-70f147cd4cb4",
+ "detail_id": "f141e3534bcd1db2",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/55ee8a11-5bec-4a14-9365-70f147cd4cb4/ata-arms-etro-12g",
+ "title": "ATA ARMS ETRO 12G",
+ "price_dkk": 2400,
+ "weapon_type": "Haglgevær",
+ "brand": "ATA Arms",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-04",
+ "age_days": 5,
+ "postnummer": "7441",
+ "by": "Bording",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/55ee8a11-5bec-4a14-9365-70f147cd4cb4/0.webp",
+ "image_count": 3,
+ "lat": 56.15035869,
+ "lon": 9.25469883,
+ "description": "Sælger denne lette og kompakte haglgevær. Kan søges på jagt og SKV",
+ "images": [
+  {
+   "full": "/images/55ee8a11-5bec-4a14-9365-70f147cd4cb4/0.webp",
+   "thumb": "/thumbs/55ee8a11-5bec-4a14-9365-70f147cd4cb4/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/55ee8a11-5bec-4a14-9365-70f147cd4cb4/1.webp",
+   "thumb": "/thumbs/55ee8a11-5bec-4a14-9365-70f147cd4cb4/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/55ee8a11-5bec-4a14-9365-70f147cd4cb4/2.webp",
+   "thumb": "/thumbs/55ee8a11-5bec-4a14-9365-70f147cd4cb4/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

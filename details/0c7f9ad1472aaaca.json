@@ -1,0 +1,69 @@
+{
+ "id": "cf82c302-8c02-4779-ac4b-6ab95901f7cc",
+ "detail_id": "0c7f9ad1472aaaca",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cf82c302-8c02-4779-ac4b-6ab95901f7cc/browning-ultra-xs-12-70-76cm",
+ "title": "Browning Ultra XS 12/70 76cm",
+ "price_dkk": 16500,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-05",
+ "age_days": 4,
+ "postnummer": "9900",
+ "by": "Frederikshavn",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/0.webp",
+ "image_count": 7,
+ "lat": 57.42465984,
+ "lon": 10.4353151,
+ "description": "Utrolig velholdt Browning Ultra XS 76cm med justerbar kindpude,  4 udvendige chokes og original opbevaringskasse.",
+ "images": [
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/0.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/1.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/2.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/3.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/4.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/5.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cf82c302-8c02-4779-ac4b-6ab95901f7cc/6.webp",
+   "thumb": "/thumbs/cf82c302-8c02-4779-ac4b-6ab95901f7cc/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "f4b0a647-e68e-4690-a550-71feeed02f06",
+ "detail_id": "1f2d968985652783",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f4b0a647-e68e-4690-a550-71feeed02f06/baikal-ij-18e",
+ "title": "Baikal ij 18E",
+ "price_dkk": 800,
+ "weapon_type": "Haglgevær",
+ "brand": "Baikal",
+ "calibers": [
+  "16/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-08",
+ "age_days": 1,
+ "postnummer": "7200",
+ "by": "Grindsted",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/0.webp",
+ "image_count": 6,
+ "lat": 55.75986358,
+ "lon": 8.89887879,
+ "description": "Meget velholdt enkeltløbet haglgevær, model ij 18E,1/2 trangboring,kaliber 16-70. \nTotal længde 115,5 cm.\nLøb 73 cm.\nJagttegn nødvendigt og omregistrering inden man forlader adressen. \nKan leveres Esbjerg eller grindsted.",
+ "images": [
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/0.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/1.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/2.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/3.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/4.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f4b0a647-e68e-4690-a550-71feeed02f06/5.webp",
+   "thumb": "/thumbs/f4b0a647-e68e-4690-a550-71feeed02f06/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

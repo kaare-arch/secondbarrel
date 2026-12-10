@@ -1,0 +1,39 @@
+{
+ "id": "3aba82b0-c6dc-45cd-9b0f-db367249f475",
+ "detail_id": "53a138fc9f335551",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/3aba82b0-c6dc-45cd-9b0f-db367249f475/husqvarna-jagtriffel-6-5-x-55",
+ "title": "Husqvarna jagtriffel 6,5 x 55",
+ "price_dkk": 1000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Husqvarna",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-09",
+ "age_days": 0,
+ "postnummer": "5230",
+ "by": "Odense M",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/3aba82b0-c6dc-45cd-9b0f-db367249f475/0.webp",
+ "image_count": 2,
+ "lat": 55.37859541,
+ "lon": 10.4114235,
+ "description": "Velholdt og velskydende jagtriffel, fuldskæftet med sigtekikkert og magasinbrønd med plads til 4 patroner.",
+ "images": [
+  {
+   "full": "/images/3aba82b0-c6dc-45cd-9b0f-db367249f475/0.webp",
+   "thumb": "/thumbs/3aba82b0-c6dc-45cd-9b0f-db367249f475/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3aba82b0-c6dc-45cd-9b0f-db367249f475/1.webp",
+   "thumb": "/thumbs/3aba82b0-c6dc-45cd-9b0f-db367249f475/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

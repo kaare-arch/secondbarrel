@@ -1,0 +1,43 @@
+{
+ "id": "cafb4b52-4c70-4d7b-9d4f-c9a32a500feb",
+ "detail_id": "f94c37d52744ef17",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/bane-salonriffel",
+ "title": "Bane Salonriffel",
+ "price_dkk": 4000,
+ "weapon_type": "Salonriffel",
+ "brand": "Anschütz",
+ "calibers": [],
+ "is_dealer": true,
+ "listed_date": "2026-03-01",
+ "age_days": 284,
+ "postnummer": null,
+ "by": null,
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/0.webp",
+ "image_count": 3,
+ "lat": null,
+ "lon": null,
+ "description": "Anschütz Match 54 22L salonriffel.\nSkyder perfekt, pæn stand.\nJusterbar bagskæfte\nFoderal medfølger.\nRifflen der ikke kan slides op.\nSkal omreg. inden udlevering, SKV2",
+ "images": [
+  {
+   "full": "/images/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/0.webp",
+   "thumb": "/thumbs/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/1.webp",
+   "thumb": "/thumbs/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/2.webp",
+   "thumb": "/thumbs/cafb4b52-4c70-4d7b-9d4f-c9a32a500feb/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

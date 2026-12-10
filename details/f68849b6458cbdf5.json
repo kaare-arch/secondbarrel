@@ -1,0 +1,45 @@
+{
+ "id": "0bf1221b-9521-4372-b2be-41546f23d703",
+ "detail_id": "f68849b6458cbdf5",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/0bf1221b-9521-4372-b2be-41546f23d703/aya-jagtgevaer",
+ "title": "Aya jagtgevær",
+ "price_dkk": 15000,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-09",
+ "age_days": 0,
+ "postnummer": "6040",
+ "by": "Egtved",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/0bf1221b-9521-4372-b2be-41546f23d703/0.webp",
+ "image_count": 3,
+ "lat": 55.61664144,
+ "lon": 9.29089234,
+ "description": "Aya Ambassador jagtgevær sælges\nMeget velholdt Aya Ambassador 12/70 jagtgevær sælges, det er en af topmodellerne fra Aya med den ægte sidelås.\nDer er ingen brugsmærker på løb eller skæfte, en rigtig fin skovbøsse.",
+ "images": [
+  {
+   "full": "/images/0bf1221b-9521-4372-b2be-41546f23d703/0.webp",
+   "thumb": "/thumbs/0bf1221b-9521-4372-b2be-41546f23d703/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/0bf1221b-9521-4372-b2be-41546f23d703/1.webp",
+   "thumb": "/thumbs/0bf1221b-9521-4372-b2be-41546f23d703/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/0bf1221b-9521-4372-b2be-41546f23d703/2.webp",
+   "thumb": "/thumbs/0bf1221b-9521-4372-b2be-41546f23d703/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

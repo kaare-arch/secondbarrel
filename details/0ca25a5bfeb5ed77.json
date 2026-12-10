@@ -1,0 +1,45 @@
+{
+ "id": "jjsu.dk/shop/carl-gustaf--cal-65x55",
+ "detail_id": "0ca25a5bfeb5ed77",
+ "source": "jjsu.dk",
+ "source_label": "JJSU",
+ "url": "https://www.jjsu.dk/shop/carl-gustaf--cal-65x55/",
+ "title": "Carl Gustaf - Cal. 6,5x55",
+ "price_dkk": 2499,
+ "weapon_type": "Jagtriffel",
+ "brand": "Carl Gustaf",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "9700",
+ "by": "Brønderslev",
+ "stand_gg": null,
+ "thumb": "/thumbs/jjsu.dk/shop/carl-gustaf--cal-65x55/0.webp",
+ "image_count": 3,
+ "lat": 57.28432949,
+ "lon": 9.88277134,
+ "description": "Fuldskæftet Carl Gustaf Tilstand: Brugt. Kaliber: 6,5x55 Totallængde: 113,00cm Pibelængde: 72,50cm Vægt: Ca. 3215g System: Repeter Indvendigt 5 skuds magasin Monteret med Bushnell Buckhorn sigtekikkert",
+ "images": [
+  {
+   "full": "/images/jjsu.dk/shop/carl-gustaf--cal-65x55/0.jpg",
+   "thumb": "/thumbs/jjsu.dk/shop/carl-gustaf--cal-65x55/0.webp",
+   "width": 540,
+   "height": 540
+  },
+  {
+   "full": "/images/jjsu.dk/shop/carl-gustaf--cal-65x55/1.jpg",
+   "thumb": "/thumbs/jjsu.dk/shop/carl-gustaf--cal-65x55/1.webp",
+   "width": 1000,
+   "height": 1000
+  },
+  {
+   "full": "/images/jjsu.dk/shop/carl-gustaf--cal-65x55/2.jpg",
+   "thumb": "/thumbs/jjsu.dk/shop/carl-gustaf--cal-65x55/2.webp",
+   "width": 540,
+   "height": 540
+  }
+ ]
+}
