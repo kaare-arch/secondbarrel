@@ -1,0 +1,43 @@
+{
+ "id": "f156ee6c-d857-49e7-8dbe-9b7c8e0262fb",
+ "detail_id": "e4ff308c2f8f2e02",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/miruko-tr1",
+ "title": "Miruko tr1.",
+ "price_dkk": 10000,
+ "weapon_type": "Haglgevær",
+ "brand": "Miroku",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-11",
+ "age_days": 1,
+ "postnummer": "5450",
+ "by": "Otterup",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/0.webp",
+ "image_count": 3,
+ "lat": 55.53833721,
+ "lon": 10.39404998,
+ "description": "Den er cerviseret ved våbensmed. Det er en trap 7000 tr1. Sjælden model med choks.",
+ "images": [
+  {
+   "full": "/images/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/0.webp",
+   "thumb": "/thumbs/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/1.webp",
+   "thumb": "/thumbs/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/2.webp",
+   "thumb": "/thumbs/f156ee6c-d857-49e7-8dbe-9b7c8e0262fb/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

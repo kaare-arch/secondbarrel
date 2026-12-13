@@ -1,0 +1,45 @@
+{
+ "id": "b1094cb1-9f99-408a-981e-6241c83ceb62",
+ "detail_id": "3129a185f6d25233",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/b1094cb1-9f99-408a-981e-6241c83ceb62/blaser-k95-black-edition-links",
+ "title": "BLASER K95 BLACK EDITION LINKS",
+ "price_dkk": 35000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Blaser",
+ "calibers": [
+  ".270 Wby Mag"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-10",
+ "age_days": 2,
+ "postnummer": "3480",
+ "by": "Fredensborg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/b1094cb1-9f99-408a-981e-6241c83ceb62/0.webp",
+ "image_count": 3,
+ "lat": 55.97086354,
+ "lon": 12.40200836,
+ "description": "BLASER K95 BLACK EDITION FRA 2023 I KAL .270 WBY MAG, M/15-1 MUNDINGSGEVIND, LUXUS SKÆFTE TRÆ. NÆSTEN SOM NY MED FÅ BRUGSMÆRKER.",
+ "images": [
+  {
+   "full": "/images/b1094cb1-9f99-408a-981e-6241c83ceb62/0.webp",
+   "thumb": "/thumbs/b1094cb1-9f99-408a-981e-6241c83ceb62/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b1094cb1-9f99-408a-981e-6241c83ceb62/1.webp",
+   "thumb": "/thumbs/b1094cb1-9f99-408a-981e-6241c83ceb62/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b1094cb1-9f99-408a-981e-6241c83ceb62/2.webp",
+   "thumb": "/thumbs/b1094cb1-9f99-408a-981e-6241c83ceb62/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

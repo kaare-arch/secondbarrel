@@ -1,0 +1,49 @@
+{
+ "id": "245a7d56-92de-495b-806c-271283d262bf",
+ "detail_id": "6c70bde781de7c20",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/245a7d56-92de-495b-806c-271283d262bf/beretta",
+ "title": "Beretta",
+ "price_dkk": 7500,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-10",
+ "age_days": 2,
+ "postnummer": "6818",
+ "by": "Årre",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/245a7d56-92de-495b-806c-271283d262bf/0.webp",
+ "image_count": 4,
+ "lat": 55.57689258,
+ "lon": 8.71515262,
+ "description": "Sælges for ældre herre som har købt denne halvautomat. Det har været et fejlkøb, og han kan kun skyde med s/s. \nGeværet som nyt, og model kan ses på billederne. Ved salg omreg. Og forvisning af jagttegn. Kun henvendelse på tlf. [tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/245a7d56-92de-495b-806c-271283d262bf/0.webp",
+   "thumb": "/thumbs/245a7d56-92de-495b-806c-271283d262bf/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/245a7d56-92de-495b-806c-271283d262bf/1.webp",
+   "thumb": "/thumbs/245a7d56-92de-495b-806c-271283d262bf/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/245a7d56-92de-495b-806c-271283d262bf/2.webp",
+   "thumb": "/thumbs/245a7d56-92de-495b-806c-271283d262bf/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/245a7d56-92de-495b-806c-271283d262bf/3.webp",
+   "thumb": "/thumbs/245a7d56-92de-495b-806c-271283d262bf/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

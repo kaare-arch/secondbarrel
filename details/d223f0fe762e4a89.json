@@ -4,14 +4,16 @@
  "source": "gg",
  "source_label": "Gul og Gratis",
  "url": "https://www.guloggratis.dk/annonce/43c9e39e-839c-4e6c-b327-50296023edcd/mauser-k98",
- "title": "Mauser K98",
+ "title": "Mauser K98 evt.bytte",
  "price_dkk": 3700,
  "weapon_type": "Jagtriffel",
  "brand": "Mauser",
- "calibers": [],
+ "calibers": [
+  "20/76"
+ ],
  "is_dealer": false,
  "listed_date": "2026-11-26",
- "age_days": 13,
+ "age_days": 16,
  "postnummer": "7200",
  "by": "Grindsted",
  "stand_gg": null,
@@ -19,7 +21,7 @@
  "image_count": 7,
  "lat": 55.75986358,
  "lon": 8.89887879,
- "description": "Jagtriffel. \nMed laminatskæfte. \nOttrup pibe. \nRechtnagel finaftræk. \nRechtnagel stålrail. \nMundingsbremse. \n39 stk sako blade 10,7 g blyfri. \nRcbs diesæt og hylster holder. \nDiverse norma hylstre. \nVåbentilladelse og jagttegn  en selvfølge. \nMeget præcist og velholdt.",
+ "description": "Jagtriffel. \nMed laminatskæfte. \nOttrup pibe. \nRechtnagel finaftræk. \nRechtnagel stålrail. \nMundingsbremse. \n39 stk sako blade 10,7 g blyfri. \nRcbs diesæt og hylster holder. \nDiverse norma hylstre. \nVåbentilladelse og jagttegn  en selvfølge. \nMeget præcist og velholdt. \nEvt.bytte med 20-76 mm o/u.",
  "images": [
   {
    "full": "/images/43c9e39e-839c-4e6c-b327-50296023edcd/0.webp",
