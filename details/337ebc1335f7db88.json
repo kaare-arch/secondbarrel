@@ -1,0 +1,45 @@
+{
+ "id": "808e13a7-1c1b-4031-90a1-804cf016ae62",
+ "detail_id": "337ebc1335f7db88",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/808e13a7-1c1b-4031-90a1-804cf016ae62/lanber-sporter-over-under-12-76",
+ "title": "Lanber Sporter Over/under 12/76",
+ "price_dkk": 6000,
+ "weapon_type": "Haglgevær",
+ "brand": "Lanber",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 0,
+ "postnummer": "2000",
+ "by": "Frederiksberg",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/808e13a7-1c1b-4031-90a1-804cf016ae62/0.webp",
+ "image_count": 3,
+ "lat": 55.67945641,
+ "lon": 12.51562935,
+ "description": "Fin Lanber Sporter over/under i kaliber 12/76. Rigtig fin og i god mekanisk stand. Låsen kører meget smidigt uden at være slidt. \nI geværet er der pt. 1/4 og 1/2 chokes i.",
+ "images": [
+  {
+   "full": "/images/808e13a7-1c1b-4031-90a1-804cf016ae62/0.webp",
+   "thumb": "/thumbs/808e13a7-1c1b-4031-90a1-804cf016ae62/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/808e13a7-1c1b-4031-90a1-804cf016ae62/1.webp",
+   "thumb": "/thumbs/808e13a7-1c1b-4031-90a1-804cf016ae62/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/808e13a7-1c1b-4031-90a1-804cf016ae62/2.webp",
+   "thumb": "/thumbs/808e13a7-1c1b-4031-90a1-804cf016ae62/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

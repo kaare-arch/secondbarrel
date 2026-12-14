@@ -1,0 +1,57 @@
+{
+ "id": "c0572cd9-8ad9-4075-863f-700a40d85edf",
+ "detail_id": "2b92c01c0b3560bb",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c0572cd9-8ad9-4075-863f-700a40d85edf/haglgevaer-s-s-kal-12-70",
+ "title": "Haglgevær S/S kal. 12/70",
+ "price_dkk": 1000,
+ "weapon_type": "Haglgevær",
+ "brand": "Laurona",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 0,
+ "postnummer": "4600",
+ "by": "Køge",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/0.webp",
+ "image_count": 5,
+ "lat": 55.4617703,
+ "lon": 12.12455693,
+ "description": "Haglgevær Laurona Eipar i kaliber 12/70.\n\nTraditionelt spansk brugsgevær i god brugsstand.\nHar aldrig haft problemer med at skyde med stålhagl i det.\n\nFlot kontinentalskæfte og dobbelt aftrækker. Automatisk sikring\n\nSælges da jeg har købt andet S/S\n\nJagttegn eller våbentilladelse skal forevises",
+ "images": [
+  {
+   "full": "/images/c0572cd9-8ad9-4075-863f-700a40d85edf/0.webp",
+   "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c0572cd9-8ad9-4075-863f-700a40d85edf/1.webp",
+   "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c0572cd9-8ad9-4075-863f-700a40d85edf/2.webp",
+   "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c0572cd9-8ad9-4075-863f-700a40d85edf/3.webp",
+   "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c0572cd9-8ad9-4075-863f-700a40d85edf/4.webp",
+   "thumb": "/thumbs/c0572cd9-8ad9-4075-863f-700a40d85edf/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "ab1b9707-0035-4a06-96bd-ef4d36ad4a08",
+ "detail_id": "be459b7d6fb8bdde",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/zastava-fuldskaeftet-riffel",
+ "title": "Zastava fuldskæftet riffel",
+ "price_dkk": 1995,
+ "weapon_type": "Jagtriffel",
+ "brand": "Zastava",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 0,
+ "postnummer": "7330",
+ "by": "Brande",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/0.webp",
+ "image_count": 2,
+ "lat": 55.93341595,
+ "lon": 9.0912202,
+ "description": "Kaliber 308 med Picatinny baser inkl. Oliven Tracer Pro  kikkert 2,5 x 10 x 50 mm inkl. rødpunkt.",
+ "images": [
+  {
+   "full": "/images/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/0.webp",
+   "thumb": "/thumbs/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/1.webp",
+   "thumb": "/thumbs/ab1b9707-0035-4a06-96bd-ef4d36ad4a08/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

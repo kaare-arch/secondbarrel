@@ -1,0 +1,61 @@
+{
+ "id": "c3d70134-075f-4e00-90bf-8640eaa8d934",
+ "detail_id": "6b2ad424248ab48c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c3d70134-075f-4e00-90bf-8640eaa8d934/mossberg-4x4-bolt-action",
+ "title": "Mossberg 4x4 Bolt action",
+ "price_dkk": 7500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Mossberg",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 0,
+ "postnummer": "8380",
+ "by": "Trige",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/0.webp",
+ "image_count": 6,
+ "lat": 56.27022295,
+ "lon": 10.16086107,
+ "description": "Let kunststof skæfte, flutet pipe, mundingen bremse, inkl. ben og rem Zeiss Duralyt 3-12x50",
+ "images": [
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/0.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/1.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/2.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/3.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/4.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c3d70134-075f-4e00-90bf-8640eaa8d934/5.webp",
+   "thumb": "/thumbs/c3d70134-075f-4e00-90bf-8640eaa8d934/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

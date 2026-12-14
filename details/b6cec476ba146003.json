@@ -1,0 +1,43 @@
+{
+ "id": "01319e2a-a95b-4e8f-87ac-43b038aaef25",
+ "detail_id": "b6cec476ba146003",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/01319e2a-a95b-4e8f-87ac-43b038aaef25/bane-salonriffel-linkskytte",
+ "title": "Bane salonriffel linkskytte",
+ "price_dkk": 1500,
+ "weapon_type": "Salonriffel",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 0,
+ "postnummer": "7000",
+ "by": "Fredericia",
+ "stand_gg": null,
+ "thumb": "/thumbs/01319e2a-a95b-4e8f-87ac-43b038aaef25/0.webp",
+ "image_count": 3,
+ "lat": 55.57485304,
+ "lon": 9.65659006,
+ "description": "Velholdt bane riffel til linkskytte",
+ "images": [
+  {
+   "full": "/images/01319e2a-a95b-4e8f-87ac-43b038aaef25/0.webp",
+   "thumb": "/thumbs/01319e2a-a95b-4e8f-87ac-43b038aaef25/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/01319e2a-a95b-4e8f-87ac-43b038aaef25/1.webp",
+   "thumb": "/thumbs/01319e2a-a95b-4e8f-87ac-43b038aaef25/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/01319e2a-a95b-4e8f-87ac-43b038aaef25/2.webp",
+   "thumb": "/thumbs/01319e2a-a95b-4e8f-87ac-43b038aaef25/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
