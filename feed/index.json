@@ -1,6 +1,6 @@
 {
  "site": "https://secondbarrel.com",
- "updated": "14. dec. 2026 kl. 01:31",
+ "updated": "15. dec. 2026 kl. 01:30",
  "fields": {
   "title": "annoncens titel",
   "price_dkk": "udbudspris i kr. (sælgers egen pris)",
@@ -21,7 +21,7 @@
  "feeds": [
   {
    "type": "Jagtriffel",
-   "count": 1251,
+   "count": 1245,
    "feed": "https://secondbarrel.com/feed/jagtrifler.json",
    "page": "https://secondbarrel.com/jagtrifler/"
   },
@@ -33,13 +33,13 @@
   },
   {
    "type": "Kombinationsvåben",
-   "count": 124,
+   "count": 125,
    "feed": "https://secondbarrel.com/feed/kombivaaben.json",
    "page": "https://secondbarrel.com/kombivaaben/"
   },
   {
    "type": "Salonriffel",
-   "count": 99,
+   "count": 101,
    "feed": "https://secondbarrel.com/feed/salonrifler.json",
    "page": "https://secondbarrel.com/salonrifler/"
   },

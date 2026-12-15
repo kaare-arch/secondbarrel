@@ -1,0 +1,39 @@
+{
+ "id": "efa90c0f-3835-4f00-b987-55b503f041bb",
+ "detail_id": "5c04037dbec2335a",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/efa90c0f-3835-4f00-b987-55b503f041bb/chiappa-22-lr-salon-riffel",
+ "title": "Chiappa 22 lr salon riffel",
+ "price_dkk": 3200,
+ "weapon_type": "Salonriffel",
+ "brand": "Chiappa",
+ "calibers": [
+  ".22 LR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-14",
+ "age_days": 0,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/efa90c0f-3835-4f00-b987-55b503f041bb/0.webp",
+ "image_count": 2,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "Brugt Chiappa la322 takedown. \n9500 Hobro \n[tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/efa90c0f-3835-4f00-b987-55b503f041bb/0.webp",
+   "thumb": "/thumbs/efa90c0f-3835-4f00-b987-55b503f041bb/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/efa90c0f-3835-4f00-b987-55b503f041bb/1.webp",
+   "thumb": "/thumbs/efa90c0f-3835-4f00-b987-55b503f041bb/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

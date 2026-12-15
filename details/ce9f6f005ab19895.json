@@ -1,0 +1,45 @@
+{
+ "id": "cbb8ff76-1f16-4858-bb94-3b036531b6fe",
+ "detail_id": "ce9f6f005ab19895",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cbb8ff76-1f16-4858-bb94-3b036531b6fe/sabatti-rover-scout-308win-med-vortex-2-7-32-scout",
+ "title": "Sabatti Rover Scout 308Win med vortex 2-7×32 Scout",
+ "price_dkk": 8500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sabatti",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-14",
+ "age_days": 0,
+ "postnummer": "8920",
+ "by": "Randers NV",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/cbb8ff76-1f16-4858-bb94-3b036531b6fe/0.webp",
+ "image_count": 3,
+ "lat": 56.48050883,
+ "lon": 9.88044731,
+ "description": "Sabatti Rover Scout 308Win 18\" med vortex crossfire ii 2 7x32 scout\nFremstår som ny. Har aldrig været på jagt, og har skydt 38 skyd på bane.\nMundingsbremse medfølger ikke. Gevind er 5/8x24",
+ "images": [
+  {
+   "full": "/images/cbb8ff76-1f16-4858-bb94-3b036531b6fe/0.webp",
+   "thumb": "/thumbs/cbb8ff76-1f16-4858-bb94-3b036531b6fe/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cbb8ff76-1f16-4858-bb94-3b036531b6fe/1.webp",
+   "thumb": "/thumbs/cbb8ff76-1f16-4858-bb94-3b036531b6fe/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cbb8ff76-1f16-4858-bb94-3b036531b6fe/2.webp",
+   "thumb": "/thumbs/cbb8ff76-1f16-4858-bb94-3b036531b6fe/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

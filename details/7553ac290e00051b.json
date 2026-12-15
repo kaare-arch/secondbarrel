@@ -1,0 +1,49 @@
+{
+ "id": "3bf567dd-88da-45c6-82ae-7c64ab22b323",
+ "detail_id": "7553ac290e00051b",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/3bf567dd-88da-45c6-82ae-7c64ab22b323/browning-b425-haglgevaer",
+ "title": "Browning B425 haglgevær",
+ "price_dkk": 5500,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-14",
+ "age_days": 0,
+ "postnummer": "7490",
+ "by": "Aulum",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/3bf567dd-88da-45c6-82ae-7c64ab22b323/0.webp",
+ "image_count": 4,
+ "lat": 56.2699576,
+ "lon": 8.79948064,
+ "description": "Skøn haglbøsse til billige penge \nPæn og velholdt. Synes det er synd den bare står i skabet. Så hvis der er nogen der er interesseret så giv lyd",
+ "images": [
+  {
+   "full": "/images/3bf567dd-88da-45c6-82ae-7c64ab22b323/0.webp",
+   "thumb": "/thumbs/3bf567dd-88da-45c6-82ae-7c64ab22b323/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3bf567dd-88da-45c6-82ae-7c64ab22b323/1.webp",
+   "thumb": "/thumbs/3bf567dd-88da-45c6-82ae-7c64ab22b323/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3bf567dd-88da-45c6-82ae-7c64ab22b323/2.webp",
+   "thumb": "/thumbs/3bf567dd-88da-45c6-82ae-7c64ab22b323/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3bf567dd-88da-45c6-82ae-7c64ab22b323/3.webp",
+   "thumb": "/thumbs/3bf567dd-88da-45c6-82ae-7c64ab22b323/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

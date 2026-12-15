@@ -1,0 +1,39 @@
+{
+ "id": "ea1ee44c-296a-4174-996e-a467def6f189",
+ "detail_id": "5ca011fa540fbf99",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ea1ee44c-296a-4174-996e-a467def6f189/tikka-m65-30-06",
+ "title": "Tikka m65 30.06",
+ "price_dkk": 2800,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-14",
+ "age_days": 0,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/ea1ee44c-296a-4174-996e-a467def6f189/0.webp",
+ "image_count": 2,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "Brugt tikka m65 30.06 med 5 skuds magasin. Gevind til lyddæmper. \n9500 Hobro \n[tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/ea1ee44c-296a-4174-996e-a467def6f189/0.webp",
+   "thumb": "/thumbs/ea1ee44c-296a-4174-996e-a467def6f189/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ea1ee44c-296a-4174-996e-a467def6f189/1.webp",
+   "thumb": "/thumbs/ea1ee44c-296a-4174-996e-a467def6f189/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
