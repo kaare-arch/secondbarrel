@@ -1,0 +1,73 @@
+{
+ "id": "fa86ecc6-5cab-4fe8-8a2b-f724b2977081",
+ "detail_id": "e20a8843fec8e4a3",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/eibar-20-x-70",
+ "title": "Eibar 20 x 70",
+ "price_dkk": 1500,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-11",
+ "age_days": 4,
+ "postnummer": "5853",
+ "by": "Ørbæk",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/0.webp",
+ "image_count": 8,
+ "lat": 55.2661035,
+ "lon": 10.63473931,
+ "description": "Eibar 20 70 det er det samme som AYA\n\nTotal længde 111 cm og til forstaftrækker  36 cm",
+ "images": [
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/0.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/1.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/2.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/3.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/4.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/5.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/6.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/7.webp",
+   "thumb": "/thumbs/fa86ecc6-5cab-4fe8-8a2b-f724b2977081/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
