@@ -4,14 +4,16 @@
  "source": "gg",
  "source_label": "Gul og Gratis",
  "url": "https://www.guloggratis.dk/annonce/e56121d6-2ba2-4b0b-ac50-40a30cf73c9f/browning-725-sporter",
- "title": "Browning 725 Sporter",
+ "title": "Browning 725 Sporter i 12/76",
  "price_dkk": 25500,
  "weapon_type": "Haglgevær",
  "brand": "Browning",
- "calibers": [],
+ "calibers": [
+  "12/76"
+ ],
  "is_dealer": false,
  "listed_date": "2026-11-29",
- "age_days": 16,
+ "age_days": 17,
  "postnummer": "9270",
  "by": "Klarup",
  "stand_gg": "Ny",
@@ -19,7 +21,7 @@
  "image_count": 6,
  "lat": 57.0191047,
  "lon": 10.05559961,
- "description": "Browning haglgevær i perfekt stand med 81cm løb, justerbar aftrækker, hvide sigtemidler og udvendige chokes. Der medfølger 5 chokes, en chokenøgle og en kuffert med lås. Den perfekte julegave til sig selv!\n\nDen har aldrig skudt.\n\nJeg sælger dette gevær, da jeg har lavet et fejlkøb.",
+ "description": "Browning haglgevær i perfekt stand med 81cm løb, justerbar aftrækker, hvide sigtemidler og udvendige chokes. Der medfølger 5 chokes, en chokenøgle og en kuffert med lås. Den perfekte julegave til sig selv!\n\nKaliber 12/76\n\nDen har aldrig skudt.\n\nJeg sælger dette gevær, da jeg har lavet et fejlkøb.",
  "images": [
   {
    "full": "/images/e56121d6-2ba2-4b0b-ac50-40a30cf73c9f/0.webp",

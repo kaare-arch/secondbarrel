@@ -1,0 +1,43 @@
+{
+ "id": "05b10d00-3fda-46bd-8980-34843fc7f938",
+ "detail_id": "1f6bb39064ff3296",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/05b10d00-3fda-46bd-8980-34843fc7f938/perazzi-mx12",
+ "title": "Perazzi MX12",
+ "price_dkk": 55000,
+ "weapon_type": "Haglgevær",
+ "brand": "Perazzi",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-16",
+ "age_days": 0,
+ "postnummer": "5210",
+ "by": "Odense NV",
+ "stand_gg": null,
+ "thumb": "/thumbs/05b10d00-3fda-46bd-8980-34843fc7f938/0.webp",
+ "image_count": 3,
+ "lat": 55.41754658,
+ "lon": 10.30695242,
+ "description": "Flot og speciel Perazzi MX12 fra 2012 med justerbar sigteskinne og bagskæfte, løbslængde 78 cm. Med udvendig og indvendig chokes.",
+ "images": [
+  {
+   "full": "/images/05b10d00-3fda-46bd-8980-34843fc7f938/0.webp",
+   "thumb": "/thumbs/05b10d00-3fda-46bd-8980-34843fc7f938/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/05b10d00-3fda-46bd-8980-34843fc7f938/1.webp",
+   "thumb": "/thumbs/05b10d00-3fda-46bd-8980-34843fc7f938/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/05b10d00-3fda-46bd-8980-34843fc7f938/2.webp",
+   "thumb": "/thumbs/05b10d00-3fda-46bd-8980-34843fc7f938/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
