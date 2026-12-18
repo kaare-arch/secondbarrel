@@ -1,0 +1,63 @@
+{
+ "id": "mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte",
+ "detail_id": "938bdf0ae0253d36",
+ "source": "mbjagt.dk",
+ "source_label": "MB Jagt",
+ "url": "https://mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/",
+ "title": "Simson Suhl 35E, 12-70 #Crosseye skæfte",
+ "price_dkk": 4995,
+ "weapon_type": "Haglgevær",
+ "brand": "Simson",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": null,
+ "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/0.webp",
+ "image_count": 6,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "Simson Suhl 35E",
+ "images": [
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/0.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/0.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/1.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/1.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/2.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/2.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/3.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/3.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/4.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/4.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/5.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/simson-suhl-35e-12-70-crosseye-skaefte/5.webp",
+   "width": 1024,
+   "height": 683
+  }
+ ]
+}

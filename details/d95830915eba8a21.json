@@ -1,0 +1,45 @@
+{
+ "id": "e88e4f7f-6114-444d-9c2c-92060a15e6fd",
+ "detail_id": "d95830915eba8a21",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e88e4f7f-6114-444d-9c2c-92060a15e6fd/beretta-a300-outlander-12-76",
+ "title": "Beretta a300 outlander 12/76",
+ "price_dkk": 8200,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-17",
+ "age_days": 0,
+ "postnummer": "6900",
+ "by": "Skjern",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/e88e4f7f-6114-444d-9c2c-92060a15e6fd/0.webp",
+ "image_count": 3,
+ "lat": 55.99089672,
+ "lon": 8.5388741,
+ "description": "Beretta a300 12/76 \nLøbslænge 74cm\nMedfølger choker kuffert sims og hvad der ses på billederne.\nHar maks skudt 10 skud.\nSælges da jeg ikke får den brugt.\nHar aldrig været med på jagt. \nHar kvittering på den.",
+ "images": [
+  {
+   "full": "/images/e88e4f7f-6114-444d-9c2c-92060a15e6fd/0.webp",
+   "thumb": "/thumbs/e88e4f7f-6114-444d-9c2c-92060a15e6fd/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e88e4f7f-6114-444d-9c2c-92060a15e6fd/1.webp",
+   "thumb": "/thumbs/e88e4f7f-6114-444d-9c2c-92060a15e6fd/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e88e4f7f-6114-444d-9c2c-92060a15e6fd/2.webp",
+   "thumb": "/thumbs/e88e4f7f-6114-444d-9c2c-92060a15e6fd/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

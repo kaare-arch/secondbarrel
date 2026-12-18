@@ -1,0 +1,45 @@
+{
+ "id": "921b53a4-e176-4606-9ca0-b4af5e849538",
+ "detail_id": "3d18912cc4542a8c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/921b53a4-e176-4606-9ca0-b4af5e849538/ruger-precision-rimfire-22lr",
+ "title": "Ruger precision rimfire 22lr",
+ "price_dkk": 5000,
+ "weapon_type": "Salonriffel",
+ "brand": "Ruger",
+ "calibers": [
+  ".22 LR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-13",
+ "age_days": 4,
+ "postnummer": "1718",
+ "by": "København V",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/921b53a4-e176-4606-9ca0-b4af5e849538/0.webp",
+ "image_count": 3,
+ "lat": 55.66711053,
+ "lon": 12.55560361,
+ "description": "Sælges grundet skift til magnum. Skyder godt. Der medfølger det samme som er i kassen fra ny. Sms evt [tlf fjernet]",
+ "images": [
+  {
+   "full": "/images/921b53a4-e176-4606-9ca0-b4af5e849538/0.webp",
+   "thumb": "/thumbs/921b53a4-e176-4606-9ca0-b4af5e849538/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/921b53a4-e176-4606-9ca0-b4af5e849538/1.webp",
+   "thumb": "/thumbs/921b53a4-e176-4606-9ca0-b4af5e849538/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/921b53a4-e176-4606-9ca0-b4af5e849538/2.webp",
+   "thumb": "/thumbs/921b53a4-e176-4606-9ca0-b4af5e849538/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
