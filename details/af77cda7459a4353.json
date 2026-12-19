@@ -1,0 +1,45 @@
+{
+ "id": "047a02a9-fe70-4b37-bfb4-bf29794bad17",
+ "detail_id": "af77cda7459a4353",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/047a02a9-fe70-4b37-bfb4-bf29794bad17/sauer-100-cal-243",
+ "title": "Sauer 100. Cal. 243",
+ "price_dkk": 6500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [
+  ".243 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "4450",
+ "by": "Jyderup",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/047a02a9-fe70-4b37-bfb4-bf29794bad17/0.webp",
+ "image_count": 3,
+ "lat": 55.61622153,
+ "lon": 11.38733175,
+ "description": "Sauer 100 \nCal. 243\nMed lyddæmper",
+ "images": [
+  {
+   "full": "/images/047a02a9-fe70-4b37-bfb4-bf29794bad17/0.webp",
+   "thumb": "/thumbs/047a02a9-fe70-4b37-bfb4-bf29794bad17/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/047a02a9-fe70-4b37-bfb4-bf29794bad17/1.webp",
+   "thumb": "/thumbs/047a02a9-fe70-4b37-bfb4-bf29794bad17/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/047a02a9-fe70-4b37-bfb4-bf29794bad17/2.webp",
+   "thumb": "/thumbs/047a02a9-fe70-4b37-bfb4-bf29794bad17/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

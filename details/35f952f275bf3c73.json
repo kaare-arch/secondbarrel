@@ -1,0 +1,58 @@
+{
+ "id": "64267a6b-12e4-44ea-a1b2-fcda9e4612d7",
+ "detail_id": "35f952f275bf3c73",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/sauer-202-lux",
+ "title": "Sauer 202 lux",
+ "price_dkk": 25500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [
+  "6,5x55",
+  "9,3x62"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "6240",
+ "by": "Løgumkloster",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/0.webp",
+ "image_count": 5,
+ "lat": 55.06237954,
+ "lon": 8.96415413,
+ "description": "Meget velholdt sæt .9,3x62.6,5x55.zeiss diavari v 3-12×56.zeiss varipoint v 1,1-4×24.eaw montage.2 magasiner.sauer kuffert.",
+ "images": [
+  {
+   "full": "/images/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/0.webp",
+   "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/1.webp",
+   "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/2.webp",
+   "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/3.webp",
+   "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/4.webp",
+   "thumb": "/thumbs/64267a6b-12e4-44ea-a1b2-fcda9e4612d7/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

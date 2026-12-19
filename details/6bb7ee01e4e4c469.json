@@ -1,0 +1,55 @@
+{
+ "id": "1f437eb0-0b87-4621-b5d1-2e4f2d691b84",
+ "detail_id": "6bb7ee01e4e4c469",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/blaser-r8-prof-sucess",
+ "title": "Blaser R8 prof sucess",
+ "price_dkk": 19000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Blaser",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "6900",
+ "by": "Skjern",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/0.webp",
+ "image_count": 5,
+ "lat": 55.99089672,
+ "lon": 8.5388741,
+ "description": "Blaser R8\nKaliber 30,06. \nKøbt i 2018\nBrugt til jagt så har ikke skudt meget \nLyddæmper kan medfølge. Riflen skyder ens med og uden lyddæmper \nHvis du ønsker dæmperen med er det 1500 kr oven i prisen.",
+ "images": [
+  {
+   "full": "/images/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/0.webp",
+   "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/1.webp",
+   "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/2.webp",
+   "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/3.webp",
+   "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/4.webp",
+   "thumb": "/thumbs/1f437eb0-0b87-4621-b5d1-2e4f2d691b84/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

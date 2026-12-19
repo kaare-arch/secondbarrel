@@ -1,0 +1,67 @@
+{
+ "id": "5f153fc4-2fb8-42c6-bbd3-e63fa96951ad",
+ "detail_id": "56a40393ccd55eb0",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/kuglegreb-baronesse-blaser",
+ "title": "Kuglegreb baronesse Blaser",
+ "price_dkk": 600,
+ "weapon_type": "Jagtriffel",
+ "brand": "Blaser",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "6230",
+ "by": "Rødekro",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/0.webp",
+ "image_count": 7,
+ "lat": 55.07437317,
+ "lon": 9.28037618,
+ "description": "Flot grebskugle i træ, til blaser, men passer også på Sauer, Merkel, og helt sikkert andre.\n6mm gevind.",
+ "images": [
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/0.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/1.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/2.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/3.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/4.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/5.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/6.webp",
+   "thumb": "/thumbs/5f153fc4-2fb8-42c6-bbd3-e63fa96951ad/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

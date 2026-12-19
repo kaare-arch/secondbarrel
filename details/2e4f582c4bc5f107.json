@@ -1,0 +1,57 @@
+{
+ "id": "b8f1ea36-d31f-4e31-b0b9-c928fd605127",
+ "detail_id": "2e4f582c4bc5f107",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/b8f1ea36-d31f-4e31-b0b9-c928fd605127/riffel-parker-hale-30-06",
+ "title": "Riffel, Parker Hale, 30-06.",
+ "price_dkk": 5000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Parker-Hale",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "8400",
+ "by": "Ebeltoft",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/0.webp",
+ "image_count": 5,
+ "lat": 56.26575172,
+ "lon": 10.73316474,
+ "description": "Fin jagtriffel kal 30-06 med 5 skuds magasin og Olivon Tracker Pro 3-12X56 kikkert med oplyst trådkors IR, skyder præcist hver gang.",
+ "images": [
+  {
+   "full": "/images/b8f1ea36-d31f-4e31-b0b9-c928fd605127/0.webp",
+   "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b8f1ea36-d31f-4e31-b0b9-c928fd605127/1.webp",
+   "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b8f1ea36-d31f-4e31-b0b9-c928fd605127/2.webp",
+   "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b8f1ea36-d31f-4e31-b0b9-c928fd605127/3.webp",
+   "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b8f1ea36-d31f-4e31-b0b9-c928fd605127/4.webp",
+   "thumb": "/thumbs/b8f1ea36-d31f-4e31-b0b9-c928fd605127/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

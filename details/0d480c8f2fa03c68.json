@@ -1,0 +1,43 @@
+{
+ "id": "64491ced-91ac-4913-be3c-9ba3da1f0f0d",
+ "detail_id": "0d480c8f2fa03c68",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/64491ced-91ac-4913-be3c-9ba3da1f0f0d/carl-gustav-links",
+ "title": "Carl Gustav Links",
+ "price_dkk": 7000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Carl Gustaf",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 0,
+ "postnummer": "8700",
+ "by": "Horsens",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/64491ced-91ac-4913-be3c-9ba3da1f0f0d/0.webp",
+ "image_count": 3,
+ "lat": 55.88079276,
+ "lon": 9.78149881,
+ "description": "Flot svensker sælges i god stand\nMed svingmontage og Zelss duralyt 3-12-50 med lys..\nKan ses i Århus.",
+ "images": [
+  {
+   "full": "/images/64491ced-91ac-4913-be3c-9ba3da1f0f0d/0.webp",
+   "thumb": "/thumbs/64491ced-91ac-4913-be3c-9ba3da1f0f0d/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64491ced-91ac-4913-be3c-9ba3da1f0f0d/1.webp",
+   "thumb": "/thumbs/64491ced-91ac-4913-be3c-9ba3da1f0f0d/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/64491ced-91ac-4913-be3c-9ba3da1f0f0d/2.webp",
+   "thumb": "/thumbs/64491ced-91ac-4913-be3c-9ba3da1f0f0d/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
