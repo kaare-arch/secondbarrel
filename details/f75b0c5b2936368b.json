@@ -1,0 +1,61 @@
+{
+ "id": "578958a4-71d1-47b6-9a5c-18a1d27f1c09",
+ "detail_id": "f75b0c5b2936368b",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/578958a4-71d1-47b6-9a5c-18a1d27f1c09/mossberg-goose-gun",
+ "title": "Mossberg Goose Gun",
+ "price_dkk": 2000,
+ "weapon_type": "Haglgevær",
+ "brand": "Mossberg",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-15",
+ "age_days": 4,
+ "postnummer": "7200",
+ "by": "Grindsted",
+ "stand_gg": null,
+ "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/0.webp",
+ "image_count": 6,
+ "lat": 55.75986358,
+ "lon": 8.89887879,
+ "description": "Med indstillig trangboring (cylinder, 1/2 eller fuld).\nLøb 65 cm.\nRepeter haglgevær med magasin. \nModel 195.\nJagttegn nødvendigt.",
+ "images": [
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/0.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/1.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/2.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/3.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/4.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/578958a4-71d1-47b6-9a5c-18a1d27f1c09/5.webp",
+   "thumb": "/thumbs/578958a4-71d1-47b6-9a5c-18a1d27f1c09/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

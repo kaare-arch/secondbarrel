@@ -1,0 +1,45 @@
+{
+ "id": "4b86fb72-d0ad-4428-96d2-dfb34e9d93b2",
+ "detail_id": "62dd65465d3ced79",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/haglgevaer-sportarmi-gardone-kal-12-70",
+ "title": "Haglgevær Sportarmi Gardone kal. 12/70",
+ "price_dkk": 1600,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-19",
+ "age_days": 0,
+ "postnummer": "3450",
+ "by": "Allerød",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/0.webp",
+ "image_count": 3,
+ "lat": 55.86605512,
+ "lon": 12.33661891,
+ "description": "Klassisk O/U haglgevær med 2 aftrækkere. Fin stand - ingen slør!",
+ "images": [
+  {
+   "full": "/images/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/0.webp",
+   "thumb": "/thumbs/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/1.webp",
+   "thumb": "/thumbs/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/2.webp",
+   "thumb": "/thumbs/4b86fb72-d0ad-4428-96d2-dfb34e9d93b2/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

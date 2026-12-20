@@ -1,0 +1,45 @@
+{
+ "id": "6cf8f62f-3e34-4f06-ae68-1802c98ff023",
+ "detail_id": "b50dc3ad6119564d",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/6cf8f62f-3e34-4f06-ae68-1802c98ff023/domino-o-u-12-70",
+ "title": "Domino o/u 12/70",
+ "price_dkk": 995,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-19",
+ "age_days": 0,
+ "postnummer": "8960",
+ "by": "Randers SØ",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/6cf8f62f-3e34-4f06-ae68-1802c98ff023/0.webp",
+ "image_count": 3,
+ "lat": 56.42891405,
+ "lon": 10.17690051,
+ "description": "Italienske Domino",
+ "images": [
+  {
+   "full": "/images/6cf8f62f-3e34-4f06-ae68-1802c98ff023/0.webp",
+   "thumb": "/thumbs/6cf8f62f-3e34-4f06-ae68-1802c98ff023/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/6cf8f62f-3e34-4f06-ae68-1802c98ff023/1.webp",
+   "thumb": "/thumbs/6cf8f62f-3e34-4f06-ae68-1802c98ff023/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/6cf8f62f-3e34-4f06-ae68-1802c98ff023/2.webp",
+   "thumb": "/thumbs/6cf8f62f-3e34-4f06-ae68-1802c98ff023/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "3ff6ea8b-06d8-4890-b147-a6ddf271552b",
+ "detail_id": "e880c8ffadda1537",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/3ff6ea8b-06d8-4890-b147-a6ddf271552b/diana-bandit",
+ "title": "Diana Bandit",
+ "price_dkk": 1100,
+ "weapon_type": "Pistol",
+ "brand": "Diana",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-19",
+ "age_days": 0,
+ "postnummer": "5970",
+ "by": "Ærøskøbing",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/3ff6ea8b-06d8-4890-b147-a6ddf271552b/0.webp",
+ "image_count": 3,
+ "lat": 54.85586468,
+ "lon": 10.39953328,
+ "description": "Stort set ubrugt\nMed pumpe 9 skuds magasin enkelt skudslader og manual.\nHar også en mængde hagl \nSendes ikke",
+ "images": [
+  {
+   "full": "/images/3ff6ea8b-06d8-4890-b147-a6ddf271552b/0.webp",
+   "thumb": "/thumbs/3ff6ea8b-06d8-4890-b147-a6ddf271552b/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3ff6ea8b-06d8-4890-b147-a6ddf271552b/1.webp",
+   "thumb": "/thumbs/3ff6ea8b-06d8-4890-b147-a6ddf271552b/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/3ff6ea8b-06d8-4890-b147-a6ddf271552b/2.webp",
+   "thumb": "/thumbs/3ff6ea8b-06d8-4890-b147-a6ddf271552b/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

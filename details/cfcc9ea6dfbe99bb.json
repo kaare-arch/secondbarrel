@@ -1,0 +1,39 @@
+{
+ "id": "hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1",
+ "detail_id": "cfcc9ea6dfbe99bb",
+ "source": "hunterspoint.dk",
+ "source_label": "Hunters Point",
+ "url": "https://hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1",
+ "title": "Brugt - Sauer 100 Classic 30.06 56 cm - M15x1",
+ "price_dkk": 5499,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": true,
+ "listed_date": "2026-12-17",
+ "age_days": null,
+ "postnummer": "8850",
+ "by": "Bjerringbro",
+ "stand_gg": null,
+ "thumb": "/thumbs/hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1/0.webp",
+ "image_count": 2,
+ "lat": 56.36051392,
+ "lon": 9.64257403,
+ "description": null,
+ "images": [
+  {
+   "full": "/images/hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1/0.jpg",
+   "thumb": "/thumbs/hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1/0.webp",
+   "width": 1600,
+   "height": 1600
+  },
+  {
+   "full": "/images/hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1/1.jpg",
+   "thumb": "/thumbs/hunterspoint.dk/products/brugt-sauer-100-classic-30-0656-cm-m15x1/1.webp",
+   "width": 1600,
+   "height": 1600
+  }
+ ]
+}

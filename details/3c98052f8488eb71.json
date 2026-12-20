@@ -1,0 +1,45 @@
+{
+ "id": "364b1719-e4c6-41f2-8005-ea847c4f98f1",
+ "detail_id": "3c98052f8488eb71",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/364b1719-e4c6-41f2-8005-ea847c4f98f1/merkel-helix-kaliber-6-5x55-naesten-som-ny",
+ "title": "Merkel Helix, kaliber 6,5x55, næsten som ny",
+ "price_dkk": 10500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Merkel",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-19",
+ "age_days": 0,
+ "postnummer": "3390",
+ "by": "Hundested",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/364b1719-e4c6-41f2-8005-ea847c4f98f1/0.webp",
+ "image_count": 3,
+ "lat": 55.96955957,
+ "lon": 11.91239734,
+ "description": "Merkel Helix med 3 skuds magasin, sælges pga jagtophør. Købt som ny i 2013. Har skudt Max 75 skud og er stort set ikke brugt de sidste 5 år. Der medfølger lidt patroner.",
+ "images": [
+  {
+   "full": "/images/364b1719-e4c6-41f2-8005-ea847c4f98f1/0.webp",
+   "thumb": "/thumbs/364b1719-e4c6-41f2-8005-ea847c4f98f1/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/364b1719-e4c6-41f2-8005-ea847c4f98f1/1.webp",
+   "thumb": "/thumbs/364b1719-e4c6-41f2-8005-ea847c4f98f1/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/364b1719-e4c6-41f2-8005-ea847c4f98f1/2.webp",
+   "thumb": "/thumbs/364b1719-e4c6-41f2-8005-ea847c4f98f1/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

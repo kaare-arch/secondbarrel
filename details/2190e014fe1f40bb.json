@@ -1,0 +1,67 @@
+{
+ "id": "7e49bddf-3e84-4ccf-aed4-2c1996469ff5",
+ "detail_id": "2190e014fe1f40bb",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/baikal-ij-18e",
+ "title": "Baikal ij 18E",
+ "price_dkk": 700,
+ "weapon_type": "Haglgevær",
+ "brand": "Baikal",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-15",
+ "age_days": 4,
+ "postnummer": "7200",
+ "by": "Grindsted",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/0.webp",
+ "image_count": 7,
+ "lat": 55.75986358,
+ "lon": 8.89887879,
+ "description": "Rigtig pæn stand,blanke og rene indvendige løb,boret  1/2 trangboring. \nJagttegn nødvendigt.",
+ "images": [
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/0.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/1.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/2.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/3.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/4.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/5.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/6.webp",
+   "thumb": "/thumbs/7e49bddf-3e84-4ccf-aed4-2c1996469ff5/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
