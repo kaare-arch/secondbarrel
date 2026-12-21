@@ -1,0 +1,37 @@
+{
+ "id": "e07445d0-b004-4527-bc1c-cd88b071ccf8",
+ "detail_id": "8ad94722b46700db",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e07445d0-b004-4527-bc1c-cd88b071ccf8/walther-ppq-m2-q4",
+ "title": "Walther ppq m2 q4",
+ "price_dkk": 1100,
+ "weapon_type": "Pistol",
+ "brand": "Walther",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-20",
+ "age_days": 0,
+ "postnummer": "5550",
+ "by": "Langeskov",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/e07445d0-b004-4527-bc1c-cd88b071ccf8/0.webp",
+ "image_count": 2,
+ "lat": 55.36892018,
+ "lon": 10.58001221,
+ "description": "Helt ny 4.5mm luftpistol, skudt Max 200 skud.\n\nAlle kvitteringer fra frankonia.de haves\n\nSælges kun til personer over 18",
+ "images": [
+  {
+   "full": "/images/e07445d0-b004-4527-bc1c-cd88b071ccf8/0.webp",
+   "thumb": "/thumbs/e07445d0-b004-4527-bc1c-cd88b071ccf8/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e07445d0-b004-4527-bc1c-cd88b071ccf8/1.webp",
+   "thumb": "/thumbs/e07445d0-b004-4527-bc1c-cd88b071ccf8/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

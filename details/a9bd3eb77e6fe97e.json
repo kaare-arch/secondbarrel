@@ -1,0 +1,37 @@
+{
+ "id": "4f29c744-b7c9-4b8e-8a98-c29447d7d123",
+ "detail_id": "a9bd3eb77e6fe97e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4f29c744-b7c9-4b8e-8a98-c29447d7d123/glock-19",
+ "title": "Glock 19",
+ "price_dkk": 600,
+ "weapon_type": "Pistol",
+ "brand": "Glock",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-20",
+ "age_days": 0,
+ "postnummer": "5550",
+ "by": "Langeskov",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/4f29c744-b7c9-4b8e-8a98-c29447d7d123/0.webp",
+ "image_count": 2,
+ "lat": 55.36892018,
+ "lon": 10.58001221,
+ "description": "Næsten ny glock 19 luftpistol inkl. 3000 4.5mm kugler\n\nSælges kun til personer over 18",
+ "images": [
+  {
+   "full": "/images/4f29c744-b7c9-4b8e-8a98-c29447d7d123/0.webp",
+   "thumb": "/thumbs/4f29c744-b7c9-4b8e-8a98-c29447d7d123/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4f29c744-b7c9-4b8e-8a98-c29447d7d123/1.webp",
+   "thumb": "/thumbs/4f29c744-b7c9-4b8e-8a98-c29447d7d123/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

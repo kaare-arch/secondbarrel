@@ -1,0 +1,55 @@
+{
+ "id": "c8d99d79-f231-44da-8f20-d5b56659dac1",
+ "detail_id": "32622b8c95b225ed",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c8d99d79-f231-44da-8f20-d5b56659dac1/hatsan-jet-2-rg-pcp",
+ "title": "HATSAN JET 2 RG pcp",
+ "price_dkk": 2700,
+ "weapon_type": "Pistol",
+ "brand": "Hatsan",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-03-04",
+ "age_days": 292,
+ "postnummer": "8700",
+ "by": "Horsens",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/0.webp",
+ "image_count": 5,
+ "lat": 55.88079276,
+ "lon": 9.78149881,
+ "description": "næsten ny pcp Hatsan jet 2 rg. 4,5 mm har skudt 50 skud. den har 2 x 250 bar tanke og skyder 247 m/s. den er lavet så den holder samme udgangs hastighed på 40-45 skud. den har 1/2 unf. gevind til lyddæmper. 2 stk. 8 skuds magasiner, manual, kuffert og ekstra pakninger. kan sendes.",
+ "images": [
+  {
+   "full": "/images/c8d99d79-f231-44da-8f20-d5b56659dac1/0.webp",
+   "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c8d99d79-f231-44da-8f20-d5b56659dac1/1.webp",
+   "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c8d99d79-f231-44da-8f20-d5b56659dac1/2.webp",
+   "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c8d99d79-f231-44da-8f20-d5b56659dac1/3.webp",
+   "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c8d99d79-f231-44da-8f20-d5b56659dac1/4.webp",
+   "thumb": "/thumbs/c8d99d79-f231-44da-8f20-d5b56659dac1/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

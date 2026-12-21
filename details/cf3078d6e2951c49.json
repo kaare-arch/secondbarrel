@@ -1,0 +1,63 @@
+{
+ "id": "23a69bea-1aa8-4c2a-84ff-2298a7c5453d",
+ "detail_id": "cf3078d6e2951c49",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/parker-hale-midland",
+ "title": "Parker Hale Midland",
+ "price_dkk": 2500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Parker-Hale",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-20",
+ "age_days": 0,
+ "postnummer": "4700",
+ "by": "Næstved",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/0.webp",
+ "image_count": 6,
+ "lat": 55.18747659,
+ "lon": 11.83193497,
+ "description": "Velholdt riffel i kaliber 6,5x55.\nZeiss kikkert i forstørrelse 1,5x 12 - en ældre kvalitetskikkert i stål, fremstillet til skud på korte afstande, fx drivjagt.\nRiflen er købt brugt i Hubertushuset i 2024. De har også monteret kikkerten (fra Østjysk) og indskudt riflen. Weaver stålmontage.\nDer medfølger 18 stk. blyfri patroner, patronbeholder, rensesæt og læderrem.\n\nUdleveres, når tilladelse foreligger.",
+ "images": [
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/0.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/1.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/2.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/3.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/4.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/5.webp",
+   "thumb": "/thumbs/23a69bea-1aa8-4c2a-84ff-2298a7c5453d/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

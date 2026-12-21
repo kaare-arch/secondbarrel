@@ -1,0 +1,51 @@
+{
+ "id": "8e8eac89-f395-4653-9750-56d8f1060d44",
+ "detail_id": "7a64843ea9649a7e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/8e8eac89-f395-4653-9750-56d8f1060d44/tikka-t3x-223",
+ "title": "Tikka T3X .223",
+ "price_dkk": 4500,
+ "weapon_type": "Jagtriffel",
+ "brand": "Tikka",
+ "calibers": [
+  ".223 Rem"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-20",
+ "age_days": 0,
+ "postnummer": "4270",
+ "by": "Høng",
+ "stand_gg": "Slidt",
+ "thumb": "/thumbs/8e8eac89-f395-4653-9750-56d8f1060d44/0.webp",
+ "image_count": 4,
+ "lat": 55.50308551,
+ "lon": 11.30548124,
+ "description": "Tikka t3x kaliber 223\nHar været brugt til min riffel prøve og skudt nogle fine dyr \nDen har en plet ude på kronen men har ikke haft nogle betydning for mig og min skydning. \nKan fjernere hvis man ønsker det ved at lave en ny krone \nHvis ikke man kan leve med det. \nDerfor denne pris.",
+ "images": [
+  {
+   "full": "/images/8e8eac89-f395-4653-9750-56d8f1060d44/0.webp",
+   "thumb": "/thumbs/8e8eac89-f395-4653-9750-56d8f1060d44/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8e8eac89-f395-4653-9750-56d8f1060d44/1.webp",
+   "thumb": "/thumbs/8e8eac89-f395-4653-9750-56d8f1060d44/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8e8eac89-f395-4653-9750-56d8f1060d44/2.webp",
+   "thumb": "/thumbs/8e8eac89-f395-4653-9750-56d8f1060d44/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8e8eac89-f395-4653-9750-56d8f1060d44/3.webp",
+   "thumb": "/thumbs/8e8eac89-f395-4653-9750-56d8f1060d44/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
