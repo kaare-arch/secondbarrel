@@ -1,0 +1,55 @@
+{
+ "id": "fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a",
+ "detail_id": "a78cbf356196009e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/sauer-202-med-picatinnyrail",
+ "title": "Sauer 202 med picatinnyrail",
+ "price_dkk": 10000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-21",
+ "age_days": 0,
+ "postnummer": "2730",
+ "by": "Herlev",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/0.webp",
+ "image_count": 5,
+ "lat": 55.74057031,
+ "lon": 12.42581802,
+ "description": "100% velfungerende fed riffel i det flotteste træ med picatinny rail og Ø30 ringe. \nDer medfølger org. transport kasse til den som kan benyttes til tranport i fly mm.\nDen er fra 2014 men har stået mest i våbenskabet.\nDer medfølger ;Sauer  foderal, Stalon lyddæmper, 2 og 4 skud magasin, org. Rem, patroner",
+ "images": [
+  {
+   "full": "/images/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/0.webp",
+   "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/1.webp",
+   "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/2.webp",
+   "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/3.webp",
+   "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/4.webp",
+   "thumb": "/thumbs/fe09071c-2648-40e6-8ed9-bf3a2ec4bb1a/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "15a6beab-5780-422c-8596-734761bc3aba",
+ "detail_id": "aa821fa00c259480",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/15a6beab-5780-422c-8596-734761bc3aba/mauser-243-1940-kar-98k-8x57-js",
+ "title": "Mauser 243 (1940) Kar 98K 8x57 JS",
+ "price_dkk": 5000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Mauser",
+ "calibers": [
+  ".243 Win",
+  "8x57"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-21",
+ "age_days": 0,
+ "postnummer": "5000",
+ "by": "Odense C",
+ "stand_gg": null,
+ "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/0.webp",
+ "image_count": 7,
+ "lat": 55.40946975,
+ "lon": 10.40417837,
+ "description": "Super flot Mauser Karabiner 98 Kurz\n\nNæsten nummer ens Repetér riffel, forstået på den måde at bundstykke har et andet vbn. nr. ellers er pibe, bundmetal og andre synlige dele nummer ens\n\nTrods den smukke alder på kun 86 år. står den flot, er heller ikke udskudt i piben.\n\nDer medfølger 30 8x57 JS fra S&B og en slat lade rammer  \n\nKan søges på SKV og Våbentilladelse (Jagt) \nUdleveres først når Våbentilladelse forefindes\nKan ses og prøves i 5000 Odense C",
+ "images": [
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/0.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/1.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/2.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/3.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/4.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/5.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/15a6beab-5780-422c-8596-734761bc3aba/6.webp",
+   "thumb": "/thumbs/15a6beab-5780-422c-8596-734761bc3aba/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

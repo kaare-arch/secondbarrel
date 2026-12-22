@@ -1,0 +1,39 @@
+{
+ "id": "4221d0a4-6007-4641-9244-c494728c61c0",
+ "detail_id": "1cc34c1d9f5ae818",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/4221d0a4-6007-4641-9244-c494728c61c0/otterup-schultz-larsen-jagtriffel-kaliber-30-06",
+ "title": "Otterup/Schultz&Larsen jagtriffel kaliber 30.06",
+ "price_dkk": 3000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Otterup",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-21",
+ "age_days": 0,
+ "postnummer": "7600",
+ "by": "Struer",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/4221d0a4-6007-4641-9244-c494728c61c0/0.webp",
+ "image_count": 2,
+ "lat": 56.45291193,
+ "lon": 8.54722904,
+ "description": "S&L jagtriffel med spansk fabrikeret Mauserlås sælges. Riflen har skudt under 100 skud og er særdeles præcis, som en S&L pibe er. Sidesikring, magasin tømmes i bunden ved aftrækkerbøjle.\nSælges grundet sygdom.",
+ "images": [
+  {
+   "full": "/images/4221d0a4-6007-4641-9244-c494728c61c0/0.webp",
+   "thumb": "/thumbs/4221d0a4-6007-4641-9244-c494728c61c0/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/4221d0a4-6007-4641-9244-c494728c61c0/1.webp",
+   "thumb": "/thumbs/4221d0a4-6007-4641-9244-c494728c61c0/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

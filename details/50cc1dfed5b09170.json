@@ -1,0 +1,69 @@
+{
+ "id": "mbjagt.dk/shop/browning-b525-game-i-12-76",
+ "detail_id": "50cc1dfed5b09170",
+ "source": "mbjagt.dk",
+ "source_label": "MB Jagt",
+ "url": "https://mbjagt.dk/shop/browning-b525-game-i-12-76/",
+ "title": "Browning B525 Game I, 12-76",
+ "price_dkk": 10999,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": null,
+ "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/0.webp",
+ "image_count": 7,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "Browning B525 Game I",
+ "images": [
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/0.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/0.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/1.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/1.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/2.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/2.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/3.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/3.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/4.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/4.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/5.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/5.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/browning-b525-game-i-12-76/6.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/browning-b525-game-i-12-76/6.webp",
+   "width": 1024,
+   "height": 683
+  }
+ ]
+}

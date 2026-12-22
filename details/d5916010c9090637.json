@@ -1,0 +1,75 @@
+{
+ "id": "mbjagt.dk/shop/aya-gold-point-12-70",
+ "detail_id": "d5916010c9090637",
+ "source": "mbjagt.dk",
+ "source_label": "MB Jagt",
+ "url": "https://mbjagt.dk/shop/aya-gold-point-12-70/",
+ "title": "AYA Gold Point, 12-70",
+ "price_dkk": 12995,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": null,
+ "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/0.webp",
+ "image_count": 8,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "AYA Gold PointBrugt AYA Gold Point haglgevær i kaliber 12-70. Dette side-by-side våben er forsynet med engelsk skæfte samt ejektor. Løbene måler 63 cm. Dette gevær har en trangboring på 1/2 – 1/2.",
+ "images": [
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/0.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/0.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/1.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/1.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/2.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/2.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/3.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/3.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/4.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/4.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/5.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/5.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/6.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/6.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-gold-point-12-70/7.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-gold-point-12-70/7.webp",
+   "width": 1024,
+   "height": 683
+  }
+ ]
+}
