@@ -1,0 +1,31 @@
+{
+ "id": "f6b083fd-2b23-4754-99ea-7fab7fd204f2",
+ "detail_id": "d6b749048a89f420",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f6b083fd-2b23-4754-99ea-7fab7fd204f2/remington-7600",
+ "title": "Remington 7600",
+ "price_dkk": 3000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Remington",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-22",
+ "age_days": 0,
+ "postnummer": "8600",
+ "by": "Silkeborg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/f6b083fd-2b23-4754-99ea-7fab7fd204f2/0.webp",
+ "image_count": 1,
+ "lat": 56.17147071,
+ "lon": 9.4900253,
+ "description": "Fed pumprifel",
+ "images": [
+  {
+   "full": "/images/f6b083fd-2b23-4754-99ea-7fab7fd204f2/0.webp",
+   "thumb": "/thumbs/f6b083fd-2b23-4754-99ea-7fab7fd204f2/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

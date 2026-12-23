@@ -1,0 +1,75 @@
+{
+ "id": "mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2",
+ "detail_id": "f3fd8988b40aff44",
+ "source": "mbjagt.dk",
+ "source_label": "MB Jagt",
+ "url": "https://mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/",
+ "title": "AYA Guldmann Ambassador, 12-70",
+ "price_dkk": 13999,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": true,
+ "listed_date": null,
+ "age_days": null,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": null,
+ "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/0.webp",
+ "image_count": 8,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "AYA Guldmann Ambassador",
+ "images": [
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/0.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/0.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/1.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/1.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/2.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/2.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/3.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/3.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/4.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/4.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/5.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/5.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/6.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/6.webp",
+   "width": 1024,
+   "height": 683
+  },
+  {
+   "full": "/images/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/7.jpg",
+   "thumb": "/thumbs/mbjagt.dk/shop/aya-guldmann-ambassador-12-70-2/7.webp",
+   "width": 1024,
+   "height": 683
+  }
+ ]
+}

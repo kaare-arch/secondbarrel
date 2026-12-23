@@ -1,0 +1,43 @@
+{
+ "id": "ed88e5c2-a8d2-4882-af02-eed1a759631e",
+ "detail_id": "3b78b4362853ba2c",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/ed88e5c2-a8d2-4882-af02-eed1a759631e/langaa-hagl-og-hk-krudtdaase",
+ "title": "Langå hagl og HK krudtdåse",
+ "price_dkk": 400,
+ "weapon_type": "Haglgevær",
+ "brand": "Heckler & Koch",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-22",
+ "age_days": 0,
+ "postnummer": "7080",
+ "by": "Børkop",
+ "stand_gg": null,
+ "thumb": "/thumbs/ed88e5c2-a8d2-4882-af02-eed1a759631e/0.webp",
+ "image_count": 3,
+ "lat": 55.65097364,
+ "lon": 9.65846332,
+ "description": "Hele originale æsker med Langå hagl.\nDer er 1 pund hagl i hver æske\n1 stk HK krudtdåse som er tom",
+ "images": [
+  {
+   "full": "/images/ed88e5c2-a8d2-4882-af02-eed1a759631e/0.webp",
+   "thumb": "/thumbs/ed88e5c2-a8d2-4882-af02-eed1a759631e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ed88e5c2-a8d2-4882-af02-eed1a759631e/1.webp",
+   "thumb": "/thumbs/ed88e5c2-a8d2-4882-af02-eed1a759631e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/ed88e5c2-a8d2-4882-af02-eed1a759631e/2.webp",
+   "thumb": "/thumbs/ed88e5c2-a8d2-4882-af02-eed1a759631e/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

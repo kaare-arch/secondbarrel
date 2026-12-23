@@ -1,0 +1,31 @@
+{
+ "id": "b2a7fe01-0c26-4016-9290-c45225f12d9b",
+ "detail_id": "b4314706aef7217b",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/b2a7fe01-0c26-4016-9290-c45225f12d9b/vinci",
+ "title": "Vinci",
+ "price_dkk": 5000,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-22",
+ "age_days": 0,
+ "postnummer": "8600",
+ "by": "Silkeborg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/b2a7fe01-0c26-4016-9290-c45225f12d9b/0.webp",
+ "image_count": 1,
+ "lat": 56.17147071,
+ "lon": 9.4900253,
+ "description": "Lækker halv automat",
+ "images": [
+  {
+   "full": "/images/b2a7fe01-0c26-4016-9290-c45225f12d9b/0.webp",
+   "thumb": "/thumbs/b2a7fe01-0c26-4016-9290-c45225f12d9b/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
