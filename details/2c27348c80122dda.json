@@ -1,0 +1,37 @@
+{
+ "id": "945e9352-72a8-4d3f-a808-5556c73277c9",
+ "detail_id": "2c27348c80122dda",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/945e9352-72a8-4d3f-a808-5556c73277c9/nikko-skeet-model-312",
+ "title": "Nikko Skeet Model 312",
+ "price_dkk": 3200,
+ "weapon_type": "Haglgevær",
+ "brand": "Nikko",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-23",
+ "age_days": 0,
+ "postnummer": "8660",
+ "by": "Skanderborg",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/945e9352-72a8-4d3f-a808-5556c73277c9/0.webp",
+ "image_count": 2,
+ "lat": 56.02388208,
+ "lon": 9.89235588,
+ "description": "Rigtig fint Nikko haglgevær m/ singeltrigger og løbsvælger\nSkudt max 50 skud\nGodkendt til stålhagl\nSælges kun til en der kan fremvise gyldigt jagttegn samt billede legitimation \nOg registrering sker inden overdragelse",
+ "images": [
+  {
+   "full": "/images/945e9352-72a8-4d3f-a808-5556c73277c9/0.webp",
+   "thumb": "/thumbs/945e9352-72a8-4d3f-a808-5556c73277c9/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/945e9352-72a8-4d3f-a808-5556c73277c9/1.webp",
+   "thumb": "/thumbs/945e9352-72a8-4d3f-a808-5556c73277c9/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

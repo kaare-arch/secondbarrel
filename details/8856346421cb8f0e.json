@@ -1,0 +1,67 @@
+{
+ "id": "25f1b0b1-95a5-4b38-8536-14931e521a68",
+ "detail_id": "8856346421cb8f0e",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/25f1b0b1-95a5-4b38-8536-14931e521a68/miroku-sp120",
+ "title": "Miroku sp120",
+ "price_dkk": 300,
+ "weapon_type": "Haglgevær",
+ "brand": "Miroku",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 5,
+ "postnummer": "6240",
+ "by": "Løgumkloster",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/0.webp",
+ "image_count": 7,
+ "lat": 55.06237954,
+ "lon": 8.96415413,
+ "description": "Her er et gevær, du nok ikke kommer til at møde magen til på dine jagter.sælges for akzeptabel bud over 40000kr",
+ "images": [
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/0.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/1.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/2.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/3.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/4.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/5.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/25f1b0b1-95a5-4b38-8536-14931e521a68/6.webp",
+   "thumb": "/thumbs/25f1b0b1-95a5-4b38-8536-14931e521a68/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

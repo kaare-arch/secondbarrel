@@ -1,0 +1,49 @@
+{
+ "id": "7c7bb428-92a4-47b2-9d1f-15cd5763b01a",
+ "detail_id": "c36da9555fb963bc",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/aya-president",
+ "title": "Aya president",
+ "price_dkk": 17500,
+ "weapon_type": "Haglgevær",
+ "brand": "AyA",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-23",
+ "age_days": 0,
+ "postnummer": "9610",
+ "by": "Nørager",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/0.webp",
+ "image_count": 4,
+ "lat": 56.74794316,
+ "lon": 9.63042311,
+ "description": "Aya president pæn velholdt boret 1/4-1-4\nLøb68cm",
+ "images": [
+  {
+   "full": "/images/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/0.webp",
+   "thumb": "/thumbs/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/1.webp",
+   "thumb": "/thumbs/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/2.webp",
+   "thumb": "/thumbs/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/3.webp",
+   "thumb": "/thumbs/7c7bb428-92a4-47b2-9d1f-15cd5763b01a/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

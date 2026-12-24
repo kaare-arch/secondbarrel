@@ -1,0 +1,58 @@
+{
+ "id": "7626199e-a05f-4618-a8c4-3fc5e7ab9a66",
+ "detail_id": "2ca332ea35df44c4",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/beretta-a400-687",
+ "title": "Beretta A400 /687",
+ "price_dkk": 8900,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [
+  "12/76",
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-18",
+ "age_days": 5,
+ "postnummer": "6240",
+ "by": "Løgumkloster",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/0.webp",
+ "image_count": 5,
+ "lat": 55.06237954,
+ "lon": 8.96415413,
+ "description": "687, 12/70 ,med CH,8900 kr.  A 400 xplor Action ,12/76 med CH, 10900kr",
+ "images": [
+  {
+   "full": "/images/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/0.webp",
+   "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/1.webp",
+   "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/2.webp",
+   "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/3.webp",
+   "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/4.webp",
+   "thumb": "/thumbs/7626199e-a05f-4618-a8c4-3fc5e7ab9a66/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
