@@ -1,0 +1,39 @@
+{
+ "id": "10ba593d-522f-4bfd-b5c9-811f4e10eb90",
+ "detail_id": "7564393639a78fe3",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/10ba593d-522f-4bfd-b5c9-811f4e10eb90/cz-455-17-hmr",
+ "title": "Cz 455 17 hmr",
+ "price_dkk": 5500,
+ "weapon_type": "Salonriffel",
+ "brand": "CZ",
+ "calibers": [
+  ".17 HMR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-23",
+ "age_days": 1,
+ "postnummer": "8850",
+ "by": "Bjerringbro",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/10ba593d-522f-4bfd-b5c9-811f4e10eb90/0.webp",
+ "image_count": 2,
+ "lat": 56.36051392,
+ "lon": 9.64257403,
+ "description": "Cz455 med thumbhole laminat skæft \nMed Veksel pibe system \nGevind M 14x1\nCenter point kikkert 3-12 x 50\nBillige støtte ben",
+ "images": [
+  {
+   "full": "/images/10ba593d-522f-4bfd-b5c9-811f4e10eb90/0.webp",
+   "thumb": "/thumbs/10ba593d-522f-4bfd-b5c9-811f4e10eb90/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/10ba593d-522f-4bfd-b5c9-811f4e10eb90/1.webp",
+   "thumb": "/thumbs/10ba593d-522f-4bfd-b5c9-811f4e10eb90/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
