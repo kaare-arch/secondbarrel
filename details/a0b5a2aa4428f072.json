@@ -1,0 +1,57 @@
+{
+ "id": "e45a6bb0-3a8d-4f8b-b062-a975e1c04153",
+ "detail_id": "a0b5a2aa4428f072",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/beretta-silver-pigeon-iii-12-76",
+ "title": "BERETTA SILVER PIGEON III 12/76",
+ "price_dkk": 15000,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-25",
+ "age_days": 0,
+ "postnummer": "7200",
+ "by": "Grindsted",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/0.webp",
+ "image_count": 5,
+ "lat": 55.75986358,
+ "lon": 8.89887879,
+ "description": "Super fint haglgevær med masser af skud i sig endnu. Sælges da jeg ikke får den brugt.",
+ "images": [
+  {
+   "full": "/images/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/0.webp",
+   "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/1.webp",
+   "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/2.webp",
+   "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/3.webp",
+   "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/4.webp",
+   "thumb": "/thumbs/e45a6bb0-3a8d-4f8b-b062-a975e1c04153/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
