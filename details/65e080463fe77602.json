@@ -1,0 +1,31 @@
+{
+ "id": "0039591d-add9-4c63-99c6-0123340395c6",
+ "detail_id": "65e080463fe77602",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/0039591d-add9-4c63-99c6-0123340395c6/w-s",
+ "title": "W&S",
+ "price_dkk": 25000,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-26",
+ "age_days": 0,
+ "postnummer": "4050",
+ "by": "Skibby",
+ "stand_gg": null,
+ "thumb": "/thumbs/0039591d-add9-4c63-99c6-0123340395c6/0.webp",
+ "image_count": 1,
+ "lat": 55.76620904,
+ "lon": 12.00889849,
+ "description": "W&S model 3200 game\n76cm løb og flot skæfte\nAftagelige sidelåse",
+ "images": [
+  {
+   "full": "/images/0039591d-add9-4c63-99c6-0123340395c6/0.webp",
+   "thumb": "/thumbs/0039591d-add9-4c63-99c6-0123340395c6/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

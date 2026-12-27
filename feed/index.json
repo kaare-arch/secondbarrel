@@ -1,6 +1,6 @@
 {
  "site": "https://secondbarrel.com",
- "updated": "26. dec. 2026 kl. 01:31",
+ "updated": "27. dec. 2026 kl. 01:30",
  "fields": {
   "title": "annoncens titel",
   "price_dkk": "udbudspris i kr. (sælgers egen pris)",
@@ -27,13 +27,13 @@
   },
   {
    "type": "Haglgevær",
-   "count": 671,
+   "count": 676,
    "feed": "https://secondbarrel.com/feed/haglgevaer.json",
    "page": "https://secondbarrel.com/haglgevaer/"
   },
   {
    "type": "Kombinationsvåben",
-   "count": 117,
+   "count": 119,
    "feed": "https://secondbarrel.com/feed/kombivaaben.json",
    "page": "https://secondbarrel.com/kombivaaben/"
   },
@@ -45,7 +45,7 @@
   },
   {
    "type": "Pistol",
-   "count": 919,
+   "count": 918,
    "feed": "https://secondbarrel.com/feed/pistoler.json",
    "page": "https://secondbarrel.com/pistoler/"
   },

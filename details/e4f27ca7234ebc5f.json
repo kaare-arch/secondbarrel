@@ -1,0 +1,51 @@
+{
+ "id": "e3b76658-ec0f-4ec5-8fe8-5d2297886b8e",
+ "detail_id": "e4f27ca7234ebc5f",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/b25-browning",
+ "title": "B25 Browning",
+ "price_dkk": 17500,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-26",
+ "age_days": 0,
+ "postnummer": "4050",
+ "by": "Skibby",
+ "stand_gg": null,
+ "thumb": "/thumbs/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/0.webp",
+ "image_count": 4,
+ "lat": 55.76620904,
+ "lon": 12.00889849,
+ "description": "Browning B25 gravering B1 made in belgium \n12/70 med 70 cm løb og swanneck skæfte",
+ "images": [
+  {
+   "full": "/images/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/0.webp",
+   "thumb": "/thumbs/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/1.webp",
+   "thumb": "/thumbs/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/2.webp",
+   "thumb": "/thumbs/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/3.webp",
+   "thumb": "/thumbs/e3b76658-ec0f-4ec5-8fe8-5d2297886b8e/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
