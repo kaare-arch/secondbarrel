@@ -1,0 +1,63 @@
+{
+ "id": "e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed",
+ "detail_id": "d86d0eec87bc8bf4",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/mauser-jagtriffel-kal-6-5x55",
+ "title": "Mauser Jagtriffel kal. 6,5x55",
+ "price_dkk": 2000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Mauser",
+ "calibers": [
+  "6,5x55"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-27",
+ "age_days": 0,
+ "postnummer": "9000",
+ "by": "Aalborg",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/0.webp",
+ "image_count": 6,
+ "lat": 57.04071943,
+ "lon": 9.89137823,
+ "description": "Specialbygget, fuldskæftet Mauser-riffel i kal. 6,5x55 med præcisionsaftræk og påmonteret Weaver-stålkikkert.\nEn særdeles velskydende og handy riffel, der ligger godt i hænderne uden at være stor og klodset.",
+ "images": [
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/0.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/1.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/2.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/3.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/4.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/5.webp",
+   "thumb": "/thumbs/e2f4c286-8cf9-4bf1-ba07-fc6c5bb59aed/5.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

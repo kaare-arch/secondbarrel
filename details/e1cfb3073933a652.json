@@ -1,0 +1,45 @@
+{
+ "id": "e16f5278-4410-458c-90eb-68e86122de98",
+ "detail_id": "e1cfb3073933a652",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e16f5278-4410-458c-90eb-68e86122de98/haenel-9-kipplauf-riffel-270-win",
+ "title": "Haenel 9, kipplauf riffel, 270 Win",
+ "price_dkk": 12300,
+ "weapon_type": "Jagtriffel",
+ "brand": "Haenel",
+ "calibers": [
+  ".270 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-27",
+ "age_days": 0,
+ "postnummer": "9500",
+ "by": "Hobro",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/e16f5278-4410-458c-90eb-68e86122de98/0.webp",
+ "image_count": 3,
+ "lat": 56.63884509,
+ "lon": 9.70994296,
+ "description": "Haenel 9, kipplauf riffel, 270 Win, som ny, skudt max 150 skud, er en neddroslet Merkel, dvs. til en trediedel af prisen får man en Merkel kipplauf, virkelig godt aftræk - og med stiksnelle.\nObs uden kikkert og lyddæmper. Lyddæmper kan evt. tilkøbes.",
+ "images": [
+  {
+   "full": "/images/e16f5278-4410-458c-90eb-68e86122de98/0.webp",
+   "thumb": "/thumbs/e16f5278-4410-458c-90eb-68e86122de98/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e16f5278-4410-458c-90eb-68e86122de98/1.webp",
+   "thumb": "/thumbs/e16f5278-4410-458c-90eb-68e86122de98/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e16f5278-4410-458c-90eb-68e86122de98/2.webp",
+   "thumb": "/thumbs/e16f5278-4410-458c-90eb-68e86122de98/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
