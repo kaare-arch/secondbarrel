@@ -1,0 +1,69 @@
+{
+ "id": "791b3e89-611f-4771-b622-fd2caf16f236",
+ "detail_id": "877641a82e43f961",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/791b3e89-611f-4771-b622-fd2caf16f236/savage-24b-bockbuchsflinte-bbf",
+ "title": "Savage 24B Bockbüchsflinte bbf",
+ "price_dkk": 1000,
+ "weapon_type": "Kombinationsvåben",
+ "brand": "Savage",
+ "calibers": [
+  ".22 LR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-28",
+ "age_days": 0,
+ "postnummer": "7500",
+ "by": "Holstebro",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/0.webp",
+ "image_count": 7,
+ "lat": 56.34794414,
+ "lon": 8.58519299,
+ "description": "Savage 24B 410/76 & 22LR.\n1 kasse CCI 22LR\n32 stk Eley Magnum Bismuth\n16 stk Rottweil Magnum Steel \n14 stk Eley 65mm Steel \n\nBockbüchsflinte, bbf, Haglgevær, Salonriffel",
+ "images": [
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/0.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/1.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/2.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/3.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/0.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/5.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/791b3e89-611f-4771-b622-fd2caf16f236/6.webp",
+   "thumb": "/thumbs/791b3e89-611f-4771-b622-fd2caf16f236/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "2a433504-6eb4-4a37-8a1f-e0799e779177",
+ "detail_id": "2277065173c567cc",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/2a433504-6eb4-4a37-8a1f-e0799e779177/sauer-apollon-12-76-m-chokes-brugt-faa-gange",
+ "title": "Sauer Apollon 12-76 m/chokes - brugt få gange",
+ "price_dkk": 10000,
+ "weapon_type": "Haglgevær",
+ "brand": "Sauer",
+ "calibers": [
+  "12/76",
+  "20/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-28",
+ "age_days": 0,
+ "postnummer": "2000",
+ "by": "Frederiksberg",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/2a433504-6eb4-4a37-8a1f-e0799e779177/0.webp",
+ "image_count": 1,
+ "lat": 55.67945641,
+ "lon": 12.51562935,
+ "description": "Sauer Apollon\nKal. 20/76\nEjektor\nChokes\n\nKun brugt få gange på bane. Sauer er kendt for deres høje standarder inden for våbenproduktion, og Apollon 20/76 er ingen undtagelse.",
+ "images": [
+  {
+   "full": "/images/2a433504-6eb4-4a37-8a1f-e0799e779177/0.webp",
+   "thumb": "/thumbs/2a433504-6eb4-4a37-8a1f-e0799e779177/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

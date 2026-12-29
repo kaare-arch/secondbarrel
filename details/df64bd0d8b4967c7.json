@@ -1,0 +1,55 @@
+{
+ "id": "176cd443-66e3-4174-b708-d6d8c64dd263",
+ "detail_id": "df64bd0d8b4967c7",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/176cd443-66e3-4174-b708-d6d8c64dd263/beretta-silver-pigeon",
+ "title": "Beretta Silver Pigeon",
+ "price_dkk": 11500,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-28",
+ "age_days": 0,
+ "postnummer": "6800",
+ "by": "Varde",
+ "stand_gg": null,
+ "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/0.webp",
+ "image_count": 5,
+ "lat": 55.65607154,
+ "lon": 8.52854473,
+ "description": "Fint haglgevær. \nHar fået service, hvor der er skifte lidt dele. Så klar til jagt eller flugtskydning \n\nMed ekstra sports skæfte sæt. \nJusterbar kolbe.",
+ "images": [
+  {
+   "full": "/images/176cd443-66e3-4174-b708-d6d8c64dd263/0.webp",
+   "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/176cd443-66e3-4174-b708-d6d8c64dd263/1.webp",
+   "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/176cd443-66e3-4174-b708-d6d8c64dd263/2.webp",
+   "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/176cd443-66e3-4174-b708-d6d8c64dd263/3.webp",
+   "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/176cd443-66e3-4174-b708-d6d8c64dd263/4.webp",
+   "thumb": "/thumbs/176cd443-66e3-4174-b708-d6d8c64dd263/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
