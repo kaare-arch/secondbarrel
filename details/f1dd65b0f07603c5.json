@@ -1,0 +1,39 @@
+{
+ "id": "82823171-de22-4491-a4a3-d05315b7478b",
+ "detail_id": "f1dd65b0f07603c5",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/82823171-de22-4491-a4a3-d05315b7478b/haglgevaer-sbs-kal-12-70",
+ "title": "Haglgevær sbs kal 12/70",
+ "price_dkk": 400,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-29",
+ "age_days": 0,
+ "postnummer": "8450",
+ "by": "Hammel",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/82823171-de22-4491-a4a3-d05315b7478b/0.webp",
+ "image_count": 2,
+ "lat": 56.26356721,
+ "lon": 9.8817943,
+ "description": "Pæn og velholdt haglgevær kal 12/70 Side/by/side sælge incl ca 30 stk stål hagl patroner \nSamlet pris 400\nKan afh af person m/Gyldig jagttegn, over 18 år.",
+ "images": [
+  {
+   "full": "/images/82823171-de22-4491-a4a3-d05315b7478b/0.webp",
+   "thumb": "/thumbs/82823171-de22-4491-a4a3-d05315b7478b/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/82823171-de22-4491-a4a3-d05315b7478b/1.webp",
+   "thumb": "/thumbs/82823171-de22-4491-a4a3-d05315b7478b/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "e38097c4-12c0-48bb-9950-b72414bd018e",
+ "detail_id": "12aeea07c31c653a",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e38097c4-12c0-48bb-9950-b72414bd018e/lincoln-premier-haglboesse-i-kaliber-12-89",
+ "title": "Lincoln Premier haglbøsse i kaliber 12/89",
+ "price_dkk": 2000,
+ "weapon_type": "Haglgevær",
+ "brand": "FAIR",
+ "calibers": [
+  "12/89"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-29",
+ "age_days": 0,
+ "postnummer": "9240",
+ "by": "Nibe",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/0.webp",
+ "image_count": 5,
+ "lat": 56.97662743,
+ "lon": 9.47764363,
+ "description": "Super velholdt i nærmest ny-stand som er perfekt til at plukke gæs ned fra himlen.\n\nUden chokes og ejector",
+ "images": [
+  {
+   "full": "/images/e38097c4-12c0-48bb-9950-b72414bd018e/0.webp",
+   "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e38097c4-12c0-48bb-9950-b72414bd018e/1.webp",
+   "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e38097c4-12c0-48bb-9950-b72414bd018e/2.webp",
+   "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e38097c4-12c0-48bb-9950-b72414bd018e/3.webp",
+   "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e38097c4-12c0-48bb-9950-b72414bd018e/4.webp",
+   "thumb": "/thumbs/e38097c4-12c0-48bb-9950-b72414bd018e/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

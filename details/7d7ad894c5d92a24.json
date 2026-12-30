@@ -1,0 +1,43 @@
+{
+ "id": "e3ad2c9b-96c9-403b-8e94-6c6be3616c87",
+ "detail_id": "7d7ad894c5d92a24",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/diana-model-5",
+ "title": "Diana model 5",
+ "price_dkk": 700,
+ "weapon_type": "Pistol",
+ "brand": "Diana",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-29",
+ "age_days": 0,
+ "postnummer": "4330",
+ "by": "Hvalsø",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/0.webp",
+ "image_count": 3,
+ "lat": 55.58583604,
+ "lon": 11.86940589,
+ "description": "Brugsspor, men fungerer fint. Sælges da den ikke bliver brugt.",
+ "images": [
+  {
+   "full": "/images/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/0.webp",
+   "thumb": "/thumbs/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/1.webp",
+   "thumb": "/thumbs/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/2.webp",
+   "thumb": "/thumbs/e3ad2c9b-96c9-403b-8e94-6c6be3616c87/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

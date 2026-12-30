@@ -1,0 +1,69 @@
+{
+ "id": "f56593e9-73cd-440c-9413-a69774d5fda5",
+ "detail_id": "f1d0cf81925dee08",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f56593e9-73cd-440c-9413-a69774d5fda5/sauer-202-links-kal-22-250",
+ "title": "Sauer 202 Links, kal. 22-250",
+ "price_dkk": 5999,
+ "weapon_type": "Jagtriffel",
+ "brand": "Sauer",
+ "calibers": [
+  ".22-250"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-29",
+ "age_days": 0,
+ "postnummer": "5250",
+ "by": "Odense SV",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/0.webp",
+ "image_count": 7,
+ "lat": 55.35251254,
+ "lon": 10.29791607,
+ "description": "Sauer 202 Links riffel inklusiv pibe kal. 22-250\nUden kikkert og montage 5.999,-\nMed Zeiss kikkert og montage +3.000- mere.",
+ "images": [
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/0.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/1.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/2.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/3.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/4.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/5.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f56593e9-73cd-440c-9413-a69774d5fda5/6.webp",
+   "thumb": "/thumbs/f56593e9-73cd-440c-9413-a69774d5fda5/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "5c4e4535-69b8-4d74-b003-520a4df74af4",
+ "detail_id": "abf40d898e0b6940",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/5c4e4535-69b8-4d74-b003-520a4df74af4/miroku-mk-70",
+ "title": "Miroku MK 70",
+ "price_dkk": 13500,
+ "weapon_type": "Haglgevær",
+ "brand": "Miroku",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-29",
+ "age_days": 0,
+ "postnummer": "6430",
+ "by": "Nordborg",
+ "stand_gg": "Ny",
+ "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/0.webp",
+ "image_count": 5,
+ "lat": 55.04290138,
+ "lon": 9.77041161,
+ "description": "Kal. 12/76.\n76 cm. løb.\nSkudt 50 skud. \nKøbt i Maj 2026 ved K.O.Skov. \nEr som ny. \nAlt medfølger. \nKøber har selvfølgelig jagttegn og omreg. våbnet. \nKontakt på [tlf fjernet].",
+ "images": [
+  {
+   "full": "/images/5c4e4535-69b8-4d74-b003-520a4df74af4/0.webp",
+   "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5c4e4535-69b8-4d74-b003-520a4df74af4/1.webp",
+   "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5c4e4535-69b8-4d74-b003-520a4df74af4/2.webp",
+   "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5c4e4535-69b8-4d74-b003-520a4df74af4/3.webp",
+   "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5c4e4535-69b8-4d74-b003-520a4df74af4/4.webp",
+   "thumb": "/thumbs/5c4e4535-69b8-4d74-b003-520a4df74af4/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
