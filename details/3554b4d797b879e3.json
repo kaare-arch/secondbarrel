@@ -1,0 +1,51 @@
+{
+ "id": "c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f",
+ "detail_id": "3554b4d797b879e3",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/krico-308-win",
+ "title": "Krico .308 win",
+ "price_dkk": 5000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Krico",
+ "calibers": [
+  ".308 Win"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-30",
+ "age_days": 0,
+ "postnummer": "6070",
+ "by": "Christiansfeld",
+ "stand_gg": null,
+ "thumb": "/thumbs/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/0.webp",
+ "image_count": 4,
+ "lat": 55.35487274,
+ "lon": 9.44750863,
+ "description": "Fin riffel med HAWKE kikkert 2,5-10x56 med lys.",
+ "images": [
+  {
+   "full": "/images/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/0.webp",
+   "thumb": "/thumbs/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/1.webp",
+   "thumb": "/thumbs/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/2.webp",
+   "thumb": "/thumbs/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/3.webp",
+   "thumb": "/thumbs/c7eb0c95-92b0-46c7-8d88-4c5a8dea8e2f/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "49ea3515-0aec-4e46-b439-555389bf208a",
+ "detail_id": "adfbfcac4776a0fc",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/49ea3515-0aec-4e46-b439-555389bf208a/cz-salonriffel-17-hmr-med-lyddaemper",
+ "title": "CZ Salonriffel 17 HMR med lyddæmper",
+ "price_dkk": 4000,
+ "weapon_type": "Salonriffel",
+ "brand": "CZ",
+ "calibers": [
+  ".17 HMR"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-30",
+ "age_days": 0,
+ "postnummer": "2820",
+ "by": "Gentofte",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/49ea3515-0aec-4e46-b439-555389bf208a/0.webp",
+ "image_count": 3,
+ "lat": 55.75145806,
+ "lon": 12.53343057,
+ "description": "A-Tec lyddæmper, patroner, bundstykke og sort plast magasin. 3-9 Nikon sigtekikkert monteret.\nIndskudt på 50 meter. \nSort syntetisk plast skæfte og i pæn stand. \nSalg forudsætter fremvisning af ID og gyldig våbentilladelse,",
+ "images": [
+  {
+   "full": "/images/49ea3515-0aec-4e46-b439-555389bf208a/0.webp",
+   "thumb": "/thumbs/49ea3515-0aec-4e46-b439-555389bf208a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/49ea3515-0aec-4e46-b439-555389bf208a/1.webp",
+   "thumb": "/thumbs/49ea3515-0aec-4e46-b439-555389bf208a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/49ea3515-0aec-4e46-b439-555389bf208a/2.webp",
+   "thumb": "/thumbs/49ea3515-0aec-4e46-b439-555389bf208a/2.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

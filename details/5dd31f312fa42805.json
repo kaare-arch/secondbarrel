@@ -1,0 +1,57 @@
+{
+ "id": "5d049516-0161-45b8-b11d-38166533d268",
+ "detail_id": "5dd31f312fa42805",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/5d049516-0161-45b8-b11d-38166533d268/pumpgun-i-magnum",
+ "title": "Pumpgun  i magnum",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-30",
+ "age_days": 0,
+ "postnummer": "6900",
+ "by": "Skjern",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/0.webp",
+ "image_count": 5,
+ "lat": 55.99089672,
+ "lon": 8.5388741,
+ "description": "Pumpgun I magnum 12/76 I fin stand men brugt. Med diverse chokes. Fungerer rigtig godt med den der sidder på.\nDet er en stevens model 350, der har patron udkast ned af. Hvilket er en stor fordel når hylstrene skal samles op.",
+ "images": [
+  {
+   "full": "/images/5d049516-0161-45b8-b11d-38166533d268/0.webp",
+   "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5d049516-0161-45b8-b11d-38166533d268/1.webp",
+   "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5d049516-0161-45b8-b11d-38166533d268/2.webp",
+   "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5d049516-0161-45b8-b11d-38166533d268/3.webp",
+   "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/5d049516-0161-45b8-b11d-38166533d268/4.webp",
+   "thumb": "/thumbs/5d049516-0161-45b8-b11d-38166533d268/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

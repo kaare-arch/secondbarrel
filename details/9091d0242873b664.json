@@ -1,0 +1,39 @@
+{
+ "id": "9e78118e-c999-4910-82a0-51144894f87f",
+ "detail_id": "9091d0242873b664",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/9e78118e-c999-4910-82a0-51144894f87f/savage-30-06-riffel-med-kikkert-2-5-10x42-optik",
+ "title": "Savage 30.06 riffel med kikkert 2,5-10X42 optik",
+ "price_dkk": 5000,
+ "weapon_type": "Jagtriffel",
+ "brand": "Savage",
+ "calibers": [
+  ".30-06"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-30",
+ "age_days": 0,
+ "postnummer": "3550",
+ "by": "Slangerup",
+ "stand_gg": "Næsten som ny",
+ "thumb": "/thumbs/9e78118e-c999-4910-82a0-51144894f87f/0.webp",
+ "image_count": 2,
+ "lat": 55.85027208,
+ "lon": 12.17447416,
+ "description": "Savage 30.06 riffel med kikkert 2,5-10X42 optik\nKan skyde alt fra regnorme til isbjørne og alt derimellem  :)",
+ "images": [
+  {
+   "full": "/images/9e78118e-c999-4910-82a0-51144894f87f/0.webp",
+   "thumb": "/thumbs/9e78118e-c999-4910-82a0-51144894f87f/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/9e78118e-c999-4910-82a0-51144894f87f/1.webp",
+   "thumb": "/thumbs/9e78118e-c999-4910-82a0-51144894f87f/1.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
