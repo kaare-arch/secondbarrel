@@ -1,6 +1,6 @@
 {
  "site": "https://secondbarrel.com",
- "updated": "31. dec. 2026 kl. 01:29",
+ "updated": "1. jan. 2027 kl. 01:29",
  "fields": {
   "title": "annoncens titel",
   "price_dkk": "udbudspris i kr. (sælgers egen pris)",
@@ -27,7 +27,7 @@
   },
   {
    "type": "Haglgevær",
-   "count": 664,
+   "count": 665,
    "feed": "https://secondbarrel.com/feed/haglgevaer.json",
    "page": "https://secondbarrel.com/haglgevaer/"
   },

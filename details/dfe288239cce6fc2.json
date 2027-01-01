@@ -1,0 +1,67 @@
+{
+ "id": "b23d964f-4ad4-4db1-8fad-4c84c689e0dc",
+ "detail_id": "dfe288239cce6fc2",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/blaser-sauer-mauser",
+ "title": "Blaser Sauer mauser",
+ "price_dkk": 700,
+ "weapon_type": "Jagtriffel",
+ "brand": "Blaser",
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2026-12-31",
+ "age_days": 0,
+ "postnummer": "6230",
+ "by": "Rødekro",
+ "stand_gg": null,
+ "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/0.webp",
+ "image_count": 7,
+ "lat": 55.07437317,
+ "lon": 9.28037618,
+ "description": "Grebskugle til Blaser Sauer mauser med 6mm gevind.\nFlot graveret med en lille sten indlagt.\nSamme størrelse kugle som originalen.",
+ "images": [
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/0.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/1.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/2.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/3.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/4.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/5.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/6.webp",
+   "thumb": "/thumbs/b23d964f-4ad4-4db1-8fad-4c84c689e0dc/6.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

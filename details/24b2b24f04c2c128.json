@@ -1,0 +1,57 @@
+{
+ "id": "cb617b6f-96d2-4b73-9f12-6f1f0109ae8d",
+ "detail_id": "24b2b24f04c2c128",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/hanegevaer-piper-bayard",
+ "title": "Hanegevær piper Bayard",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "12/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2026-12-31",
+ "age_days": 0,
+ "postnummer": "8850",
+ "by": "Bjerringbro",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/0.webp",
+ "image_count": 5,
+ "lat": 56.36051392,
+ "lon": 9.64257403,
+ "description": "A C Etabl Pieter Herstal Bayard 12/70\nEt rigtigt fint hanegevær indskudt til røgsvagt fra fabrikken, ingen sløre i lukketøj og René i løbene",
+ "images": [
+  {
+   "full": "/images/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/0.webp",
+   "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/1.webp",
+   "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/2.webp",
+   "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/3.webp",
+   "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/4.webp",
+   "thumb": "/thumbs/cb617b6f-96d2-4b73-9f12-6f1f0109ae8d/4.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
