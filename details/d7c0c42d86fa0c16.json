@@ -1,0 +1,73 @@
+{
+ "id": "f03f2877-2d1c-49e9-be5d-f9ed03265f0a",
+ "detail_id": "d7c0c42d86fa0c16",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/sjogren-automat",
+ "title": "Sjögren Automat",
+ "price_dkk": 12000,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [],
+ "is_dealer": false,
+ "listed_date": "2027-01-01",
+ "age_days": 0,
+ "postnummer": "5000",
+ "by": "Odense C",
+ "stand_gg": null,
+ "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/0.webp",
+ "image_count": 8,
+ "lat": 55.40946975,
+ "lon": 10.40417837,
+ "description": "Sjögren Automat – danskproduceret historisk halvautomatisk haglgevær\n\nSjögren Automat, fremstillet på Håndvåbenværkstederne i København i begyndelsen af 1900-tallet.\n\nKonstrueret af den svenske opfinder Carl Axel Theodor Sjögren og kendt som et af verdens tidligste halvautomatiske haglgeværer.\n\nGeværet fremstår med flot alderssvarende patina, klassisk engelsk skæfte og forskæfte med netskæring. Træværket har almindelige brugsspor efter mere end 100 år.\n\nMærkninger og oplysninger:\n\n* Fabrikat: Håndvåbenværkstederne, København\n* Model: Sjögren Automat\n* Serienummer på låsestol: 3024\n* Produktionsperiode for modellen: ca. 1908–1909\n* Mærkning: AUTOMAT. SYSTEM SJÖGREN PATENT.\n* Dansk kronestempel\n\nEt spændende stykke dansk og svensk våbenhistorie med en karakteristisk konstruktion.\n\nOverdragelse sker i henhold til gældende våbenlovgivning.",
+ "images": [
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/0.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/1.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/2.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/3.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/3.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/4.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/4.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/5.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/5.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/6.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/6.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/7.webp",
+   "thumb": "/thumbs/f03f2877-2d1c-49e9-be5d-f9ed03265f0a/7.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

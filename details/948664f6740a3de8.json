@@ -1,0 +1,51 @@
+{
+ "id": "f8631fa6-56b9-490c-ad8a-89973fe071d2",
+ "detail_id": "948664f6740a3de8",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/f8631fa6-56b9-490c-ad8a-89973fe071d2/browning-b525-jaguar-gold-diamond",
+ "title": "Browning B525 Jaguar Gold Diamond",
+ "price_dkk": 12500,
+ "weapon_type": "Haglgevær",
+ "brand": "Browning",
+ "calibers": [
+  "12/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2027-01-01",
+ "age_days": 0,
+ "postnummer": "9530",
+ "by": "Støvring",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/f8631fa6-56b9-490c-ad8a-89973fe071d2/0.webp",
+ "image_count": 4,
+ "lat": 56.89267972,
+ "lon": 9.80945918,
+ "description": "Hermed sælges en fin brugt Browning B525 Jaguar Gold Diamond i kaliber 12/76 med 3 Invector Plus chokes og original kuffert. Bredt trap forskæfte. Har kun skudt få skud årligt og er stram i låsen.",
+ "images": [
+  {
+   "full": "/images/f8631fa6-56b9-490c-ad8a-89973fe071d2/0.webp",
+   "thumb": "/thumbs/f8631fa6-56b9-490c-ad8a-89973fe071d2/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f8631fa6-56b9-490c-ad8a-89973fe071d2/1.webp",
+   "thumb": "/thumbs/f8631fa6-56b9-490c-ad8a-89973fe071d2/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f8631fa6-56b9-490c-ad8a-89973fe071d2/2.webp",
+   "thumb": "/thumbs/f8631fa6-56b9-490c-ad8a-89973fe071d2/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/f8631fa6-56b9-490c-ad8a-89973fe071d2/3.webp",
+   "thumb": "/thumbs/f8631fa6-56b9-490c-ad8a-89973fe071d2/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

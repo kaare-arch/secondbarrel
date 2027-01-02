@@ -1,0 +1,51 @@
+{
+ "id": "8a11eb45-2c56-4ce9-96e1-5a7fc90a4844",
+ "detail_id": "6cbd647922c16ebb",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/super-fin-20-70-spansk-stram-i-alt",
+ "title": "Super fin 20/70  spansk  stram i alt",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": null,
+ "calibers": [
+  "20/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2027-01-01",
+ "age_days": 0,
+ "postnummer": "7100",
+ "by": "Vejle",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/0.webp",
+ "image_count": 4,
+ "lat": 55.68014643,
+ "lon": 9.48737505,
+ "description": "Meget Lidt Brugt  Spansk  la sorda   spansk 20/70  det er billede til højre der viser denne bøsse.\n\nKun Fremvisning  Med Gyldig Jagttegn",
+ "images": [
+  {
+   "full": "/images/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/0.webp",
+   "thumb": "/thumbs/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/1.webp",
+   "thumb": "/thumbs/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/2.webp",
+   "thumb": "/thumbs/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/0.webp",
+   "thumb": "/thumbs/8a11eb45-2c56-4ce9-96e1-5a7fc90a4844/0.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

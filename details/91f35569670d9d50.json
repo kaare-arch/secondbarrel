@@ -1,0 +1,51 @@
+{
+ "id": "694a32c5-6ec6-4253-8337-6d07c6b1a942",
+ "detail_id": "91f35569670d9d50",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/694a32c5-6ec6-4253-8337-6d07c6b1a942/sauer-4-ringet",
+ "title": "SAUER  4 Ringet",
+ "price_dkk": 2500,
+ "weapon_type": "Haglgevær",
+ "brand": "Sauer",
+ "calibers": [
+  "16/70"
+ ],
+ "is_dealer": false,
+ "listed_date": "2027-01-01",
+ "age_days": 0,
+ "postnummer": "7100",
+ "by": "Vejle",
+ "stand_gg": "God, men brugt",
+ "thumb": "/thumbs/694a32c5-6ec6-4253-8337-6d07c6b1a942/0.webp",
+ "image_count": 4,
+ "lat": 55.68014643,
+ "lon": 9.48737505,
+ "description": "Super Fin 4 Ringet Sauer   16/70  100 % ok  og stram i alt   incl  ca 200 stk stål patroner.\nKun Fremvisning Med Gyldig Jagttegn",
+ "images": [
+  {
+   "full": "/images/694a32c5-6ec6-4253-8337-6d07c6b1a942/0.webp",
+   "thumb": "/thumbs/694a32c5-6ec6-4253-8337-6d07c6b1a942/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/694a32c5-6ec6-4253-8337-6d07c6b1a942/1.webp",
+   "thumb": "/thumbs/694a32c5-6ec6-4253-8337-6d07c6b1a942/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/694a32c5-6ec6-4253-8337-6d07c6b1a942/2.webp",
+   "thumb": "/thumbs/694a32c5-6ec6-4253-8337-6d07c6b1a942/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/694a32c5-6ec6-4253-8337-6d07c6b1a942/3.webp",
+   "thumb": "/thumbs/694a32c5-6ec6-4253-8337-6d07c6b1a942/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}

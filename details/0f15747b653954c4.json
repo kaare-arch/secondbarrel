@@ -1,0 +1,51 @@
+{
+ "id": "833e12c5-9fb2-418e-852c-b3127b1df67c",
+ "detail_id": "0f15747b653954c4",
+ "source": "gg",
+ "source_label": "Gul og Gratis",
+ "url": "https://www.guloggratis.dk/annonce/833e12c5-9fb2-418e-852c-b3127b1df67c/beretta-s56e-o-u-kal-20-76-velholdt",
+ "title": "Beretta s56e o/u  kal 20/76 - velholdt",
+ "price_dkk": 4800,
+ "weapon_type": "Haglgevær",
+ "brand": "Beretta",
+ "calibers": [
+  "20/76"
+ ],
+ "is_dealer": false,
+ "listed_date": "2027-01-01",
+ "age_days": 0,
+ "postnummer": "3250",
+ "by": "Gilleleje",
+ "stand_gg": null,
+ "thumb": "/thumbs/833e12c5-9fb2-418e-852c-b3127b1df67c/0.webp",
+ "image_count": 4,
+ "lat": 56.09144496,
+ "lon": 12.34028428,
+ "description": "Blev ikke afhentet !!  - så prøver igen ....;-)\nFint, let og lækkert haglgevær. Kender ikke alder. Flot og med  stram mekanik. Totallængde 110 cm\nGyldigt jagttegn og foto id kræves.",
+ "images": [
+  {
+   "full": "/images/833e12c5-9fb2-418e-852c-b3127b1df67c/0.webp",
+   "thumb": "/thumbs/833e12c5-9fb2-418e-852c-b3127b1df67c/0.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/833e12c5-9fb2-418e-852c-b3127b1df67c/1.webp",
+   "thumb": "/thumbs/833e12c5-9fb2-418e-852c-b3127b1df67c/1.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/833e12c5-9fb2-418e-852c-b3127b1df67c/2.webp",
+   "thumb": "/thumbs/833e12c5-9fb2-418e-852c-b3127b1df67c/2.webp",
+   "width": 1280,
+   "height": 960
+  },
+  {
+   "full": "/images/833e12c5-9fb2-418e-852c-b3127b1df67c/3.webp",
+   "thumb": "/thumbs/833e12c5-9fb2-418e-852c-b3127b1df67c/3.webp",
+   "width": 1280,
+   "height": 960
+  }
+ ]
+}
